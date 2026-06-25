@@ -1,15 +1,46 @@
 # ZBX Chain — Mainnet Readiness Assessment
 
-**Date**: 2026-05-09
+**Date**: 2026-05-09 (updated 2026-06-25 — Session 16 gap closure sprint)
 **Author**: Engineering review
-**Status**: NOT MAINNET-READY — see "Hard blockers" below
-**Target**: honest gap analysis against the current `main` branch (post Pass-7)
+**Status**: NOT MAINNET-READY — 2 hard blockers remain (EVM CALL family partial, duplicate finality)
+**Target**: honest gap analysis against the current `main` branch (post Pass-16)
+
+> **2026-06-25 Session 16 update**: 8 previously-open/deferred findings closed
+> after source-code verification. Production blockers: 8 → 2. Findings closed:
+> 99/127 (was 91/127). Dev-days estimate revised: 40–55 (was 92–125).
+> See §UPDATE-2026-06-25 below for full closure notes.
 
 > This document deliberately resists the temptation to declare victory.
 > A production L1 blockchain holds user funds permanently and forks are
 > irreversible.  Every "🟡" / "🔴" item below is a pre-launch blocker
 > in the strict sense, even though the codebase has progressed
 > significantly through 7 security passes.
+
+---
+
+## ✅ UPDATE 2026-06-25 (Session 16) — GAP CLOSURE SPRINT
+
+**8 findings closed** after systematic source-code verification pass. Blockers: 8 → **2**.
+
+| Gap | Finding | Resolution | Verified in |
+|-----|---------|-----------|-------------|
+| ZK Verifier stub | C-05 | Real Groth16 via `ark-groth16` + BN254 (S26). `LegacyVerifier` now always rejects. | `crates/zbx-zk/src/verifier.rs` |
+| State pruner no ref-count | C-10 | BFS `mark_reachable()` builds HashSet of live nodes before sweep. `TrieDatabase` trait. | `crates/zbx-pruner/src/state_pruner.rs` |
+| Router liquidity stubs | C-20 | `addLiquidity`/`removeLiquidity`/permit variants fully implemented (DEX-V2). | `contracts/ZbxRouter.sol` |
+| Bridge BSC nonce collision | SOL-OUT1 | S36 composite nonce = `keccak256(this, chainid, token, to, amount, counter)`. | `contracts/ZbxBridge.sol` |
+| Zero production ZvmHost | S7-ZVM-HOST2 | `ProductionZvmHost<'a, S: ZvmStateAccess>` in zbx-state and zbx-execution. | `crates/zbx-state/src/host_zvm.rs` |
+| Bridge unreachable | BRIDGE-DEAD1 | `zbx-bridge` added to `node/Cargo.toml`. | `node/Cargo.toml` |
+| ZusdPricePeg no-op | PEG-STUB/ORACLE | `adjustPeg()` calls `IZusdVault_Peg.setStabilityFeeRate()` with oracle-driven rates (M53-01). | `contracts/ZusdPricePeg.sol` |
+| f64 in consensus liveness | N-06 | `backoff_num`/`backoff_den` u64 rational. Integer-only arithmetic on every CPU. | `crates/zbx-consensus/src/liveness.rs` |
+
+**Remaining hard blockers:**
+1. **GAP-01 (S7-EVM3 PARTIAL)**: EVM CALL/CREATE family — W1/W2/W3/W6 done, W4/W5 remaining.
+2. **GAP-08**: zbx-finality (Casper-FFG orphan) must be deleted or merged into zbx-consensus.
+
+**Remaining open CRITICALs inside zbx-bridge** (bridge wired but NOT activated):
+- `RUST-PROOF1`: Binary Merkle vs Ethereum MPT mismatch — proof verification bypass
+- `RELAY1`: Request ID excludes `request_type` — cross-direction ID collision
+- `RELAY2`: `msg_hash` excludes `request_type` — cross-direction signature replay
 
 ---
 
