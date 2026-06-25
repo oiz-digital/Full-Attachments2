@@ -329,10 +329,14 @@ impl ZvmHost for MockZvmHost {
         self.code.get(addr).cloned().unwrap_or_default()
     }
     fn code_hash(&self, addr: &Address) -> [u8; 32] {
-        use sha2::{Digest, Sha256};
+        // S7-ZVM-HOST1 fix (Session 17): EVM and ZVM specs define code_hash as
+        // keccak256(bytecode), not SHA-256.  Using SHA-256 here diverged from
+        // EXTCODEHASH and EIP-1052, causing MockZvmHost to return wrong hashes
+        // in tests that compare against on-chain values.
+        use sha3::{Digest, Keccak256};
         let code = self.code(addr);
         let mut h = [0u8; 32];
-        h.copy_from_slice(&Sha256::digest(&code));
+        h.copy_from_slice(&Keccak256::digest(&code));
         h
     }
     fn block_hash(&self, _block: u64) -> [u8; 32] { [0u8; 32] }

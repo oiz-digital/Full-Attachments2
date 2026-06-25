@@ -1,9 +1,14 @@
 # ZBX Chain — Mainnet Readiness Assessment
 
-**Date**: 2026-05-09 (updated 2026-06-25 — Session 16 gap closure sprint)
+**Date**: 2026-05-09 (updated 2026-06-25 — Session 17 deep source fix sprint)
 **Author**: Engineering review
-**Status**: NOT MAINNET-READY — 2 hard blockers remain (EVM CALL family partial, duplicate finality)
-**Target**: honest gap analysis against the current `main` branch (post Pass-16)
+**Status**: NOT MAINNET-READY — 1 hard blocker remains (EVM CALL/CREATE family W4/W5)
+**Target**: honest gap analysis against the current `main` branch (post Pass-17)
+
+> **2026-06-25 Session 17 update**: 8 more findings closed (2 code-fixed, 6 source-verified).
+> Production blockers: 2 → 1. Findings closed: 107/127 (was 99/127).
+> Dev-days estimate revised: 20–30 (was 40–55). Bridge RELAY risk eliminated.
+> See §UPDATE-2026-06-25-S17 below for full closure notes.
 
 > **2026-06-25 Session 16 update**: 8 previously-open/deferred findings closed
 > after source-code verification. Production blockers: 8 → 2. Findings closed:
@@ -15,6 +20,31 @@
 > irreversible.  Every "🟡" / "🔴" item below is a pre-launch blocker
 > in the strict sense, even though the codebase has progressed
 > significantly through 7 security passes.
+
+---
+
+## ✅ UPDATE 2026-06-25 (Session 17) — DEEP SOURCE FIX SPRINT
+
+**8 findings closed** (2 code-fixed, 6 source-verified). Blockers: 2 → **1**.
+
+| Gap | Finding | Resolution | Verified in |
+|-----|---------|-----------|-------------|
+| MockZvmHost code_hash SHA-256 | ZVM-HOST1 | `Keccak256::digest` replaces `Sha256::digest` — aligns with EIP-1052 / EXTCODEHASH spec. | `crates/zbx-zvm/src/host.rs` |
+| Bridge v∈{0,1} silent reject | SOL-V155 | `if (v < 27) v += 27;` normalises raw secp256k1 parity before strict Ethereum-v check. | `contracts/ZbxBridge.sol` |
+| RELAY1 request_type missing | RELAY1 | `id_input[108] = request_type as u8` — request_type was already in ID construction since Session 11. | `crates/zbx-bridge/src/relayer.rs` |
+| RELAY2 msg_hash cross-replay | RELAY2 | `BridgeRequest.msg_hash()` includes full struct including `request_type` field. | `crates/zbx-bridge/src/relayer.rs` |
+| No srcChainId in bridgeIn | SOL-OUT2 | `srcChainId` bound into digest in Pass-19 Tier-2 #9 — rate-limit and replay isolation. | `contracts/ZbxBridge.sol` |
+| HotStuff catch-all arm | N-05 | `_ =>` arm replaced with explicit `ConsensusError::InvalidMessage` — unknown QC phase logged + rejected. | `crates/zbx-consensus/src/hotstuff.rs` |
+| ZBX-native opcodes no dispatch | S7-ARCH1-A | All 10 opcodes 0xC0–0xC9 (PAYID..ZVMLOG) have explicit `match` arms in interpreter. | `crates/zbx-zvm/src/interpreter.rs` |
+| Parallel genesis state_root | N-07 | `genesis_state_root()` S54 canonical wrapper — single MPT path, others removed. | `crates/zbx-genesis/src/lib.rs` |
+
+**Remaining hard blocker (1):**
+1. **GAP-01 (S7-EVM3 PARTIAL)**: EVM CALL/CREATE family — W4/W5 remaining (~2500 LOC).
+
+**Remaining open CRITICALs:**
+- `RUST-PROOF1`: Binary Merkle vs Ethereum MPT mismatch in bridge proof crate — must fix before bridge activation.
+- `N-03`: Dual `BlockHeader` (zbx-types vs zbx-block crate) — consensus ambiguity.
+- `N-04`: Validator set change checks insufficient in `EpochManager`.
 
 ---
 

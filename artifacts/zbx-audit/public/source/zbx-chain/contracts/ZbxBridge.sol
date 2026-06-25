@@ -373,6 +373,12 @@ contract ZbxBridge is Governable, ReentrancyGuard {
             v := byte(0, calldataload(add(sig.offset, 64)))
         }
         if (uint256(s) > HALF_N) return address(0);   // reject high-S (malleable)
+        // SOL-V155 fix (Session 17): some ECDSA libraries emit v as 0 or 1
+        // (raw secp256k1 parity bit) instead of 27/28 (Ethereum convention).
+        // Silently rejecting v∈{0,1} caused valid relay signatures to be
+        // discarded, potentially stalling bridgeIn below threshold.
+        // Normalise before the strict check so both encodings are accepted.
+        if (v < 27) v += 27;
         if (v != 27 && v != 28)  return address(0);
         return ecrecover(hash, v, r, s);
     }
