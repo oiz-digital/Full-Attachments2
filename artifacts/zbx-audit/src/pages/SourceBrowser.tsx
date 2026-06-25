@@ -175,7 +175,7 @@ export default function SourceBrowser() {
   const [selected, setSelected] = useState<FileNode | null>(null);
   const [fileContent, setFileContent] = useState<string | null>(null);
   const [fileLoading, setFileLoading] = useState(false);
-  const [expanded, setExpanded] = useState<Set<string>>(new Set(["crates", "contracts", "docs"]));
+  const [expanded, setExpanded] = useState<Set<string>>(new Set(["crates"]));
   const [searchQuery, setSearchQuery] = useState("");
   const [searchResults, setSearchResults] = useState<FileNode[]>([]);
   const [copied, setCopied] = useState(false);

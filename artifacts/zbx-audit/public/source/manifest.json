@@ -1,1119 +1,6 @@
 [
   {
     "type": "dir",
-    "name": ".github",
-    "path": ".github",
-    "children": [
-      {
-        "type": "dir",
-        "name": "workflows",
-        "path": ".github/workflows",
-        "children": [
-          {
-            "type": "file",
-            "name": "mainnet-readiness.yml",
-            "path": ".github/workflows/mainnet-readiness.yml",
-            "ext": "yml",
-            "size": 3510
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "type": "dir",
-    "name": "benches",
-    "path": "benches",
-    "children": [
-      {
-        "type": "file",
-        "name": "block_execution.rs",
-        "path": "benches/block_execution.rs",
-        "ext": "rs",
-        "size": 3344
-      },
-      {
-        "type": "file",
-        "name": "crypto.rs",
-        "path": "benches/crypto.rs",
-        "ext": "rs",
-        "size": 942
-      },
-      {
-        "type": "file",
-        "name": "evm_opcodes.rs",
-        "path": "benches/evm_opcodes.rs",
-        "ext": "rs",
-        "size": 1332
-      },
-      {
-        "type": "file",
-        "name": "tx_throughput.rs",
-        "path": "benches/tx_throughput.rs",
-        "ext": "rs",
-        "size": 1684
-      }
-    ]
-  },
-  {
-    "type": "dir",
-    "name": "config",
-    "path": "config",
-    "children": [
-      {
-        "type": "file",
-        "name": "devnet.toml",
-        "path": "config/devnet.toml",
-        "ext": "toml",
-        "size": 1262
-      },
-      {
-        "type": "file",
-        "name": "mainnet-genesis.json",
-        "path": "config/mainnet-genesis.json",
-        "ext": "json",
-        "size": 8063
-      },
-      {
-        "type": "file",
-        "name": "mainnet-validators.json",
-        "path": "config/mainnet-validators.json",
-        "ext": "json",
-        "size": 2236
-      },
-      {
-        "type": "file",
-        "name": "mainnet.toml",
-        "path": "config/mainnet.toml",
-        "ext": "toml",
-        "size": 1148
-      },
-      {
-        "type": "file",
-        "name": "testnet-genesis-zusd-note.md",
-        "path": "config/testnet-genesis-zusd-note.md",
-        "ext": "md",
-        "size": 956
-      },
-      {
-        "type": "file",
-        "name": "testnet-genesis.json",
-        "path": "config/testnet-genesis.json",
-        "ext": "json",
-        "size": 510
-      },
-      {
-        "type": "file",
-        "name": "testnet.toml",
-        "path": "config/testnet.toml",
-        "ext": "toml",
-        "size": 2616
-      }
-    ]
-  },
-  {
-    "type": "dir",
-    "name": "contracts",
-    "path": "contracts",
-    "children": [
-      {
-        "type": "dir",
-        "name": "interfaces",
-        "path": "contracts/interfaces",
-        "children": [
-          {
-            "type": "file",
-            "name": "IBridgeMultisig.sol",
-            "path": "contracts/interfaces/IBridgeMultisig.sol",
-            "ext": "sol",
-            "size": 4306
-          },
-          {
-            "type": "file",
-            "name": "IBridgeVault.sol",
-            "path": "contracts/interfaces/IBridgeVault.sol",
-            "ext": "sol",
-            "size": 3567
-          },
-          {
-            "type": "file",
-            "name": "IERC3156FlashBorrower.sol",
-            "path": "contracts/interfaces/IERC3156FlashBorrower.sol",
-            "ext": "sol",
-            "size": 2146
-          },
-          {
-            "type": "file",
-            "name": "IERC3156FlashLender.sol",
-            "path": "contracts/interfaces/IERC3156FlashLender.sol",
-            "ext": "sol",
-            "size": 2728
-          },
-          {
-            "type": "file",
-            "name": "IZBX.sol",
-            "path": "contracts/interfaces/IZBX.sol",
-            "ext": "sol",
-            "size": 3831
-          },
-          {
-            "type": "file",
-            "name": "IZbxAMM.sol",
-            "path": "contracts/interfaces/IZbxAMM.sol",
-            "ext": "sol",
-            "size": 1216
-          },
-          {
-            "type": "file",
-            "name": "IZbxEntryPoint.sol",
-            "path": "contracts/interfaces/IZbxEntryPoint.sol",
-            "ext": "sol",
-            "size": 909
-          },
-          {
-            "type": "file",
-            "name": "IZbxFlashLoan.sol",
-            "path": "contracts/interfaces/IZbxFlashLoan.sol",
-            "ext": "sol",
-            "size": 772
-          },
-          {
-            "type": "file",
-            "name": "IZBXGov.sol",
-            "path": "contracts/interfaces/IZBXGov.sol",
-            "ext": "sol",
-            "size": 1615
-          },
-          {
-            "type": "file",
-            "name": "IZbxGovernor.sol",
-            "path": "contracts/interfaces/IZbxGovernor.sol",
-            "ext": "sol",
-            "size": 1836
-          },
-          {
-            "type": "file",
-            "name": "IZbxLending.sol",
-            "path": "contracts/interfaces/IZbxLending.sol",
-            "ext": "sol",
-            "size": 1785
-          },
-          {
-            "type": "file",
-            "name": "IZbxOracle.sol",
-            "path": "contracts/interfaces/IZbxOracle.sol",
-            "ext": "sol",
-            "size": 914
-          },
-          {
-            "type": "file",
-            "name": "IZbxPayId.sol",
-            "path": "contracts/interfaces/IZbxPayId.sol",
-            "ext": "sol",
-            "size": 1039
-          },
-          {
-            "type": "file",
-            "name": "IZbxStaking.sol",
-            "path": "contracts/interfaces/IZbxStaking.sol",
-            "ext": "sol",
-            "size": 1413
-          },
-          {
-            "type": "file",
-            "name": "IZbxStarkVerifier.sol",
-            "path": "contracts/interfaces/IZbxStarkVerifier.sol",
-            "ext": "sol",
-            "size": 1519
-          },
-          {
-            "type": "file",
-            "name": "IZbxTimelock.sol",
-            "path": "contracts/interfaces/IZbxTimelock.sol",
-            "ext": "sol",
-            "size": 4503
-          },
-          {
-            "type": "file",
-            "name": "IZbxTvlOracle.sol",
-            "path": "contracts/interfaces/IZbxTvlOracle.sol",
-            "ext": "sol",
-            "size": 9311
-          },
-          {
-            "type": "file",
-            "name": "IZbxTwapOracle.sol",
-            "path": "contracts/interfaces/IZbxTwapOracle.sol",
-            "ext": "sol",
-            "size": 7632
-          },
-          {
-            "type": "file",
-            "name": "IZRC20.sol",
-            "path": "contracts/interfaces/IZRC20.sol",
-            "ext": "sol",
-            "size": 4478
-          },
-          {
-            "type": "file",
-            "name": "IZRC20Burnable.sol",
-            "path": "contracts/interfaces/IZRC20Burnable.sol",
-            "ext": "sol",
-            "size": 477
-          },
-          {
-            "type": "file",
-            "name": "IZRC20Freezable.sol",
-            "path": "contracts/interfaces/IZRC20Freezable.sol",
-            "ext": "sol",
-            "size": 1776
-          },
-          {
-            "type": "file",
-            "name": "IZRC20Lockable.sol",
-            "path": "contracts/interfaces/IZRC20Lockable.sol",
-            "ext": "sol",
-            "size": 2524
-          },
-          {
-            "type": "file",
-            "name": "IZRC20Mintable.sol",
-            "path": "contracts/interfaces/IZRC20Mintable.sol",
-            "ext": "sol",
-            "size": 723
-          },
-          {
-            "type": "file",
-            "name": "IZRC721.sol",
-            "path": "contracts/interfaces/IZRC721.sol",
-            "ext": "sol",
-            "size": 3489
-          },
-          {
-            "type": "file",
-            "name": "IZUSD.sol",
-            "path": "contracts/interfaces/IZUSD.sol",
-            "ext": "sol",
-            "size": 1404
-          },
-          {
-            "type": "file",
-            "name": "IZusdVault.sol",
-            "path": "contracts/interfaces/IZusdVault.sol",
-            "ext": "sol",
-            "size": 3137
-          }
-        ]
-      },
-      {
-        "type": "dir",
-        "name": "libraries",
-        "path": "contracts/libraries",
-        "children": [
-          {
-            "type": "file",
-            "name": "FixedPoint.sol",
-            "path": "contracts/libraries/FixedPoint.sol",
-            "ext": "sol",
-            "size": 3070
-          },
-          {
-            "type": "file",
-            "name": "GoldilocksField.sol",
-            "path": "contracts/libraries/GoldilocksField.sol",
-            "ext": "sol",
-            "size": 5063
-          },
-          {
-            "type": "file",
-            "name": "Governable.sol",
-            "path": "contracts/libraries/Governable.sol",
-            "ext": "sol",
-            "size": 5764
-          },
-          {
-            "type": "file",
-            "name": "MerklePatriciaProof.sol",
-            "path": "contracts/libraries/MerklePatriciaProof.sol",
-            "ext": "sol",
-            "size": 11575
-          },
-          {
-            "type": "file",
-            "name": "ReentrancyGuard.sol",
-            "path": "contracts/libraries/ReentrancyGuard.sol",
-            "ext": "sol",
-            "size": 2284
-          },
-          {
-            "type": "file",
-            "name": "RlpReader.sol",
-            "path": "contracts/libraries/RlpReader.sol",
-            "ext": "sol",
-            "size": 12078
-          },
-          {
-            "type": "file",
-            "name": "SafeCast.sol",
-            "path": "contracts/libraries/SafeCast.sol",
-            "ext": "sol",
-            "size": 2381
-          },
-          {
-            "type": "file",
-            "name": "SafeERC20.sol",
-            "path": "contracts/libraries/SafeERC20.sol",
-            "ext": "sol",
-            "size": 3550
-          },
-          {
-            "type": "file",
-            "name": "StarkFri.sol",
-            "path": "contracts/libraries/StarkFri.sol",
-            "ext": "sol",
-            "size": 9951
-          },
-          {
-            "type": "file",
-            "name": "StarkMerkle.sol",
-            "path": "contracts/libraries/StarkMerkle.sol",
-            "ext": "sol",
-            "size": 3728
-          },
-          {
-            "type": "file",
-            "name": "StarkTranscript.sol",
-            "path": "contracts/libraries/StarkTranscript.sol",
-            "ext": "sol",
-            "size": 5183
-          },
-          {
-            "type": "file",
-            "name": "ZvmOpcodes.sol",
-            "path": "contracts/libraries/ZvmOpcodes.sol",
-            "ext": "sol",
-            "size": 4933
-          }
-        ]
-      },
-      {
-        "type": "dir",
-        "name": "randomness",
-        "path": "contracts/randomness",
-        "children": [
-          {
-            "type": "file",
-            "name": "ZbxRandomBeacon.sol",
-            "path": "contracts/randomness/ZbxRandomBeacon.sol",
-            "ext": "sol",
-            "size": 4109
-          }
-        ]
-      },
-      {
-        "type": "dir",
-        "name": "test",
-        "path": "contracts/test",
-        "children": [
-          {
-            "type": "file",
-            "name": "Erc3156FlashMint.t.sol",
-            "path": "contracts/test/Erc3156FlashMint.t.sol",
-            "ext": "sol",
-            "size": 16036
-          },
-          {
-            "type": "file",
-            "name": "GovernorVotesIntegration.t.sol",
-            "path": "contracts/test/GovernorVotesIntegration.t.sol",
-            "ext": "sol",
-            "size": 16155
-          },
-          {
-            "type": "file",
-            "name": "MerklePatriciaProof.t.sol",
-            "path": "contracts/test/MerklePatriciaProof.t.sol",
-            "ext": "sol",
-            "size": 7180
-          },
-          {
-            "type": "file",
-            "name": "Ownable2Step.t.sol",
-            "path": "contracts/test/Ownable2Step.t.sol",
-            "ext": "sol",
-            "size": 8084
-          },
-          {
-            "type": "file",
-            "name": "Ownable2StepMigration.t.sol",
-            "path": "contracts/test/Ownable2StepMigration.t.sol",
-            "ext": "sol",
-            "size": 10098
-          },
-          {
-            "type": "file",
-            "name": "PayableCallMigration.t.sol",
-            "path": "contracts/test/PayableCallMigration.t.sol",
-            "ext": "sol",
-            "size": 18584
-          },
-          {
-            "type": "file",
-            "name": "SupportsInterface.t.sol",
-            "path": "contracts/test/SupportsInterface.t.sol",
-            "ext": "sol",
-            "size": 8543
-          },
-          {
-            "type": "file",
-            "name": "Tier2Fixes.t.sol",
-            "path": "contracts/test/Tier2Fixes.t.sol",
-            "ext": "sol",
-            "size": 20386
-          },
-          {
-            "type": "file",
-            "name": "ZbxAMM.t.sol",
-            "path": "contracts/test/ZbxAMM.t.sol",
-            "ext": "sol",
-            "size": 2996
-          },
-          {
-            "type": "file",
-            "name": "ZbxEntryPoint.t.sol",
-            "path": "contracts/test/ZbxEntryPoint.t.sol",
-            "ext": "sol",
-            "size": 2050
-          },
-          {
-            "type": "file",
-            "name": "ZbxStarkVerifier.t.sol",
-            "path": "contracts/test/ZbxStarkVerifier.t.sol",
-            "ext": "sol",
-            "size": 9267
-          },
-          {
-            "type": "file",
-            "name": "ZbxTvlOracle.t.sol",
-            "path": "contracts/test/ZbxTvlOracle.t.sol",
-            "ext": "sol",
-            "size": 54773
-          },
-          {
-            "type": "file",
-            "name": "ZbxTwapOracle.t.sol",
-            "path": "contracts/test/ZbxTwapOracle.t.sol",
-            "ext": "sol",
-            "size": 18632
-          },
-          {
-            "type": "file",
-            "name": "ZRC20FreezeParity.t.sol",
-            "path": "contracts/test/ZRC20FreezeParity.t.sol",
-            "ext": "sol",
-            "size": 10351
-          },
-          {
-            "type": "file",
-            "name": "ZRC20TokenAdvanced.t.sol",
-            "path": "contracts/test/ZRC20TokenAdvanced.t.sol",
-            "ext": "sol",
-            "size": 29474
-          },
-          {
-            "type": "file",
-            "name": "ZUSD.t.sol",
-            "path": "contracts/test/ZUSD.t.sol",
-            "ext": "sol",
-            "size": 2234
-          },
-          {
-            "type": "file",
-            "name": "ZusdVaultRedemption.t.sol",
-            "path": "contracts/test/ZusdVaultRedemption.t.sol",
-            "ext": "sol",
-            "size": 36086
-          }
-        ]
-      },
-      {
-        "type": "dir",
-        "name": "tokens",
-        "path": "contracts/tokens",
-        "children": [
-          {
-            "type": "file",
-            "name": "WZBX.sol",
-            "path": "contracts/tokens/WZBX.sol",
-            "ext": "sol",
-            "size": 4391
-          },
-          {
-            "type": "file",
-            "name": "ZbxBNB.sol",
-            "path": "contracts/tokens/ZbxBNB.sol",
-            "ext": "sol",
-            "size": 2805
-          },
-          {
-            "type": "file",
-            "name": "ZbxBTC.sol",
-            "path": "contracts/tokens/ZbxBTC.sol",
-            "ext": "sol",
-            "size": 4210
-          },
-          {
-            "type": "file",
-            "name": "ZbxETH.sol",
-            "path": "contracts/tokens/ZbxETH.sol",
-            "ext": "sol",
-            "size": 3288
-          },
-          {
-            "type": "file",
-            "name": "ZBXGov.sol",
-            "path": "contracts/tokens/ZBXGov.sol",
-            "ext": "sol",
-            "size": 17618
-          },
-          {
-            "type": "file",
-            "name": "ZbxMATIC.sol",
-            "path": "contracts/tokens/ZbxMATIC.sol",
-            "ext": "sol",
-            "size": 2667
-          },
-          {
-            "type": "file",
-            "name": "ZbxSOL.sol",
-            "path": "contracts/tokens/ZbxSOL.sol",
-            "ext": "sol",
-            "size": 3352
-          },
-          {
-            "type": "file",
-            "name": "ZbxUSDC.sol",
-            "path": "contracts/tokens/ZbxUSDC.sol",
-            "ext": "sol",
-            "size": 3950
-          },
-          {
-            "type": "file",
-            "name": "ZbxUSDT.sol",
-            "path": "contracts/tokens/ZbxUSDT.sol",
-            "ext": "sol",
-            "size": 4941
-          }
-        ]
-      },
-      {
-        "type": "dir",
-        "name": "upgradeable",
-        "path": "contracts/upgradeable",
-        "children": [
-          {
-            "type": "file",
-            "name": "ZbxProxy.sol",
-            "path": "contracts/upgradeable/ZbxProxy.sol",
-            "ext": "sol",
-            "size": 3966
-          }
-        ]
-      },
-      {
-        "type": "file",
-        "name": "BridgeMultisig.sol",
-        "path": "contracts/BridgeMultisig.sol",
-        "ext": "sol",
-        "size": 19955
-      },
-      {
-        "type": "file",
-        "name": "BridgeVault.sol",
-        "path": "contracts/BridgeVault.sol",
-        "ext": "sol",
-        "size": 17104
-      },
-      {
-        "type": "file",
-        "name": "foundry.toml",
-        "path": "contracts/foundry.toml",
-        "ext": "toml",
-        "size": 1144
-      },
-      {
-        "type": "file",
-        "name": "Multicall3.sol",
-        "path": "contracts/Multicall3.sol",
-        "ext": "sol",
-        "size": 10202
-      },
-      {
-        "type": "file",
-        "name": "Ownable2Step.sol",
-        "path": "contracts/Ownable2Step.sol",
-        "ext": "sol",
-        "size": 6133
-      },
-      {
-        "type": "file",
-        "name": "README.md",
-        "path": "contracts/README.md",
-        "ext": "md",
-        "size": 5867
-      },
-      {
-        "type": "file",
-        "name": "RewardPool.sol",
-        "path": "contracts/RewardPool.sol",
-        "ext": "sol",
-        "size": 7689
-      },
-      {
-        "type": "file",
-        "name": "TokenRegistry.sol",
-        "path": "contracts/TokenRegistry.sol",
-        "ext": "sol",
-        "size": 9318
-      },
-      {
-        "type": "file",
-        "name": "ZbxAggregatorV3.sol",
-        "path": "contracts/ZbxAggregatorV3.sol",
-        "ext": "sol",
-        "size": 9900
-      },
-      {
-        "type": "file",
-        "name": "ZbxAMM.sol",
-        "path": "contracts/ZbxAMM.sol",
-        "ext": "sol",
-        "size": 23257
-      },
-      {
-        "type": "file",
-        "name": "ZbxAMMFactory.sol",
-        "path": "contracts/ZbxAMMFactory.sol",
-        "ext": "sol",
-        "size": 5489
-      },
-      {
-        "type": "file",
-        "name": "ZbxBridge.sol",
-        "path": "contracts/ZbxBridge.sol",
-        "ext": "sol",
-        "size": 22590
-      },
-      {
-        "type": "file",
-        "name": "ZbxBundler.sol",
-        "path": "contracts/ZbxBundler.sol",
-        "ext": "sol",
-        "size": 7901
-      },
-      {
-        "type": "file",
-        "name": "ZbxCardGame.sol",
-        "path": "contracts/ZbxCardGame.sol",
-        "ext": "sol",
-        "size": 15351
-      },
-      {
-        "type": "file",
-        "name": "ZbxContractFactory.sol",
-        "path": "contracts/ZbxContractFactory.sol",
-        "ext": "sol",
-        "size": 13904
-      },
-      {
-        "type": "file",
-        "name": "ZbxDatedFutures.sol",
-        "path": "contracts/ZbxDatedFutures.sol",
-        "ext": "sol",
-        "size": 19060
-      },
-      {
-        "type": "file",
-        "name": "ZbxEntryPoint.sol",
-        "path": "contracts/ZbxEntryPoint.sol",
-        "ext": "sol",
-        "size": 17137
-      },
-      {
-        "type": "file",
-        "name": "ZbxFaucet.sol",
-        "path": "contracts/ZbxFaucet.sol",
-        "ext": "sol",
-        "size": 3845
-      },
-      {
-        "type": "file",
-        "name": "ZbxFlashLoan.sol",
-        "path": "contracts/ZbxFlashLoan.sol",
-        "ext": "sol",
-        "size": 4606
-      },
-      {
-        "type": "file",
-        "name": "ZbxGameEscrow.sol",
-        "path": "contracts/ZbxGameEscrow.sol",
-        "ext": "sol",
-        "size": 11596
-      },
-      {
-        "type": "file",
-        "name": "ZbxGameItems.sol",
-        "path": "contracts/ZbxGameItems.sol",
-        "ext": "sol",
-        "size": 14239
-      },
-      {
-        "type": "file",
-        "name": "ZbxGovernor.sol",
-        "path": "contracts/ZbxGovernor.sol",
-        "ext": "sol",
-        "size": 24920
-      },
-      {
-        "type": "file",
-        "name": "ZbxGroth16Verifier.sol",
-        "path": "contracts/ZbxGroth16Verifier.sol",
-        "ext": "sol",
-        "size": 9708
-      },
-      {
-        "type": "file",
-        "name": "ZbxLaunchpad.sol",
-        "path": "contracts/ZbxLaunchpad.sol",
-        "ext": "sol",
-        "size": 18414
-      },
-      {
-        "type": "file",
-        "name": "ZbxLendingPool.sol",
-        "path": "contracts/ZbxLendingPool.sol",
-        "ext": "sol",
-        "size": 33783
-      },
-      {
-        "type": "file",
-        "name": "ZbxLiquidStaking.sol",
-        "path": "contracts/ZbxLiquidStaking.sol",
-        "ext": "sol",
-        "size": 9812
-      },
-      {
-        "type": "file",
-        "name": "ZbxMemeFactory.sol",
-        "path": "contracts/ZbxMemeFactory.sol",
-        "ext": "sol",
-        "size": 23726
-      },
-      {
-        "type": "file",
-        "name": "ZbxMemeToken.sol",
-        "path": "contracts/ZbxMemeToken.sol",
-        "ext": "sol",
-        "size": 14865
-      },
-      {
-        "type": "file",
-        "name": "ZbxMultisig.sol",
-        "path": "contracts/ZbxMultisig.sol",
-        "ext": "sol",
-        "size": 7219
-      },
-      {
-        "type": "file",
-        "name": "ZbxNameService.sol",
-        "path": "contracts/ZbxNameService.sol",
-        "ext": "sol",
-        "size": 16662
-      },
-      {
-        "type": "file",
-        "name": "ZbxNFT.sol",
-        "path": "contracts/ZbxNFT.sol",
-        "ext": "sol",
-        "size": 14274
-      },
-      {
-        "type": "file",
-        "name": "ZbxNftMarketplace.sol",
-        "path": "contracts/ZbxNftMarketplace.sol",
-        "ext": "sol",
-        "size": 8753
-      },
-      {
-        "type": "file",
-        "name": "ZbxOptions.sol",
-        "path": "contracts/ZbxOptions.sol",
-        "ext": "sol",
-        "size": 21163
-      },
-      {
-        "type": "file",
-        "name": "ZbxOracle.sol",
-        "path": "contracts/ZbxOracle.sol",
-        "ext": "sol",
-        "size": 10074
-      },
-      {
-        "type": "file",
-        "name": "ZbxOracleConsumer.sol",
-        "path": "contracts/ZbxOracleConsumer.sol",
-        "ext": "sol",
-        "size": 4336
-      },
-      {
-        "type": "file",
-        "name": "ZbxPayId.sol",
-        "path": "contracts/ZbxPayId.sol",
-        "ext": "sol",
-        "size": 14265
-      },
-      {
-        "type": "file",
-        "name": "ZbxPaymaster.sol",
-        "path": "contracts/ZbxPaymaster.sol",
-        "ext": "sol",
-        "size": 8261
-      },
-      {
-        "type": "file",
-        "name": "ZbxPaymentGateway.sol",
-        "path": "contracts/ZbxPaymentGateway.sol",
-        "ext": "sol",
-        "size": 19901
-      },
-      {
-        "type": "file",
-        "name": "ZbxPerpetuals.sol",
-        "path": "contracts/ZbxPerpetuals.sol",
-        "ext": "sol",
-        "size": 46868
-      },
-      {
-        "type": "file",
-        "name": "ZbxPredictionMarket.sol",
-        "path": "contracts/ZbxPredictionMarket.sol",
-        "ext": "sol",
-        "size": 14052
-      },
-      {
-        "type": "file",
-        "name": "ZbxRaffle.sol",
-        "path": "contracts/ZbxRaffle.sol",
-        "ext": "sol",
-        "size": 12789
-      },
-      {
-        "type": "file",
-        "name": "ZbxRewardDistributor.sol",
-        "path": "contracts/ZbxRewardDistributor.sol",
-        "ext": "sol",
-        "size": 4713
-      },
-      {
-        "type": "file",
-        "name": "ZbxRouter.sol",
-        "path": "contracts/ZbxRouter.sol",
-        "ext": "sol",
-        "size": 22895
-      },
-      {
-        "type": "file",
-        "name": "ZbxSmartWallet.sol",
-        "path": "contracts/ZbxSmartWallet.sol",
-        "ext": "sol",
-        "size": 11619
-      },
-      {
-        "type": "file",
-        "name": "ZbxSpotOrderBook.sol",
-        "path": "contracts/ZbxSpotOrderBook.sol",
-        "ext": "sol",
-        "size": 17943
-      },
-      {
-        "type": "file",
-        "name": "ZbxStaking.sol",
-        "path": "contracts/ZbxStaking.sol",
-        "ext": "sol",
-        "size": 20286
-      },
-      {
-        "type": "file",
-        "name": "ZbxStarkVerifier.sol",
-        "path": "contracts/ZbxStarkVerifier.sol",
-        "ext": "sol",
-        "size": 11908
-      },
-      {
-        "type": "file",
-        "name": "ZbxTimelock.sol",
-        "path": "contracts/ZbxTimelock.sol",
-        "ext": "sol",
-        "size": 7834
-      },
-      {
-        "type": "file",
-        "name": "ZbxTimelockController.sol",
-        "path": "contracts/ZbxTimelockController.sol",
-        "ext": "sol",
-        "size": 4115
-      },
-      {
-        "type": "file",
-        "name": "ZbxTvlOracle.sol",
-        "path": "contracts/ZbxTvlOracle.sol",
-        "ext": "sol",
-        "size": 36230
-      },
-      {
-        "type": "file",
-        "name": "ZbxTwapOracle.sol",
-        "path": "contracts/ZbxTwapOracle.sol",
-        "ext": "sol",
-        "size": 14780
-      },
-      {
-        "type": "file",
-        "name": "ZbxVaultRegistry.sol",
-        "path": "contracts/ZbxVaultRegistry.sol",
-        "ext": "sol",
-        "size": 2815
-      },
-      {
-        "type": "file",
-        "name": "ZbxVerifier.sol",
-        "path": "contracts/ZbxVerifier.sol",
-        "ext": "sol",
-        "size": 23667
-      },
-      {
-        "type": "file",
-        "name": "ZbxVRF.sol",
-        "path": "contracts/ZbxVRF.sol",
-        "ext": "sol",
-        "size": 8801
-      },
-      {
-        "type": "file",
-        "name": "ZbxYieldOptimizer.sol",
-        "path": "contracts/ZbxYieldOptimizer.sol",
-        "ext": "sol",
-        "size": 10763
-      },
-      {
-        "type": "file",
-        "name": "ZRC20.sol",
-        "path": "contracts/ZRC20.sol",
-        "ext": "sol",
-        "size": 11305
-      },
-      {
-        "type": "file",
-        "name": "ZRC20Airdrop.sol",
-        "path": "contracts/ZRC20Airdrop.sol",
-        "ext": "sol",
-        "size": 5130
-      },
-      {
-        "type": "file",
-        "name": "ZRC20Base.sol",
-        "path": "contracts/ZRC20Base.sol",
-        "ext": "sol",
-        "size": 14168
-      },
-      {
-        "type": "file",
-        "name": "ZRC20Factory.sol",
-        "path": "contracts/ZRC20Factory.sol",
-        "ext": "sol",
-        "size": 6507
-      },
-      {
-        "type": "file",
-        "name": "ZRC20FlashMint.sol",
-        "path": "contracts/ZRC20FlashMint.sol",
-        "ext": "sol",
-        "size": 13122
-      },
-      {
-        "type": "file",
-        "name": "ZRC20Staking.sol",
-        "path": "contracts/ZRC20Staking.sol",
-        "ext": "sol",
-        "size": 8417
-      },
-      {
-        "type": "file",
-        "name": "ZRC20Standard.md",
-        "path": "contracts/ZRC20Standard.md",
-        "ext": "md",
-        "size": 11939
-      },
-      {
-        "type": "file",
-        "name": "ZRC20Token.sol",
-        "path": "contracts/ZRC20Token.sol",
-        "ext": "sol",
-        "size": 18511
-      },
-      {
-        "type": "file",
-        "name": "ZRC20TokenLocker.sol",
-        "path": "contracts/ZRC20TokenLocker.sol",
-        "ext": "sol",
-        "size": 3858
-      },
-      {
-        "type": "file",
-        "name": "ZRC20Vesting.sol",
-        "path": "contracts/ZRC20Vesting.sol",
-        "ext": "sol",
-        "size": 6035
-      },
-      {
-        "type": "file",
-        "name": "ZRC721Base.sol",
-        "path": "contracts/ZRC721Base.sol",
-        "ext": "sol",
-        "size": 13014
-      },
-      {
-        "type": "file",
-        "name": "ZUSD.sol",
-        "path": "contracts/ZUSD.sol",
-        "ext": "sol",
-        "size": 6798
-      },
-      {
-        "type": "file",
-        "name": "ZusdPricePeg.sol",
-        "path": "contracts/ZusdPricePeg.sol",
-        "ext": "sol",
-        "size": 9440
-      },
-      {
-        "type": "file",
-        "name": "ZusdStabilityPool.sol",
-        "path": "contracts/ZusdStabilityPool.sol",
-        "ext": "sol",
-        "size": 8538
-      },
-      {
-        "type": "file",
-        "name": "ZusdVault.sol",
-        "path": "contracts/ZusdVault.sol",
-        "ext": "sol",
-        "size": 38076
-      }
-    ]
-  },
-  {
-    "type": "dir",
     "name": "crates",
     "path": "crates",
     "children": [
@@ -2069,6 +956,34 @@
         "children": [
           {
             "type": "dir",
+            "name": "tests",
+            "path": "crates/zbx-consensus/tests",
+            "children": [
+              {
+                "type": "file",
+                "name": "epoch_seed_rotation.rs",
+                "path": "crates/zbx-consensus/tests/epoch_seed_rotation.rs",
+                "ext": "rs",
+                "size": 6590
+              },
+              {
+                "type": "file",
+                "name": "remote_equivocation.rs",
+                "path": "crates/zbx-consensus/tests/remote_equivocation.rs",
+                "ext": "rs",
+                "size": 20169
+              },
+              {
+                "type": "file",
+                "name": "safety_cross_epoch.rs",
+                "path": "crates/zbx-consensus/tests/safety_cross_epoch.rs",
+                "ext": "rs",
+                "size": 8613
+              }
+            ]
+          },
+          {
+            "type": "dir",
             "name": "src",
             "path": "crates/zbx-consensus/src",
             "children": [
@@ -2257,34 +1172,6 @@
             ]
           },
           {
-            "type": "dir",
-            "name": "tests",
-            "path": "crates/zbx-consensus/tests",
-            "children": [
-              {
-                "type": "file",
-                "name": "epoch_seed_rotation.rs",
-                "path": "crates/zbx-consensus/tests/epoch_seed_rotation.rs",
-                "ext": "rs",
-                "size": 6590
-              },
-              {
-                "type": "file",
-                "name": "remote_equivocation.rs",
-                "path": "crates/zbx-consensus/tests/remote_equivocation.rs",
-                "ext": "rs",
-                "size": 20169
-              },
-              {
-                "type": "file",
-                "name": "safety_cross_epoch.rs",
-                "path": "crates/zbx-consensus/tests/safety_cross_epoch.rs",
-                "ext": "rs",
-                "size": 8613
-              }
-            ]
-          },
-          {
             "type": "file",
             "name": "Cargo.toml",
             "path": "crates/zbx-consensus/Cargo.toml",
@@ -2298,6 +1185,20 @@
         "name": "zbx-contracts",
         "path": "crates/zbx-contracts",
         "children": [
+          {
+            "type": "dir",
+            "name": "tests",
+            "path": "crates/zbx-contracts/tests",
+            "children": [
+              {
+                "type": "file",
+                "name": "staking_integration.rs",
+                "path": "crates/zbx-contracts/tests/staking_integration.rs",
+                "ext": "rs",
+                "size": 9508
+              }
+            ]
+          },
           {
             "type": "dir",
             "name": "src",
@@ -2411,20 +1312,6 @@
             ]
           },
           {
-            "type": "dir",
-            "name": "tests",
-            "path": "crates/zbx-contracts/tests",
-            "children": [
-              {
-                "type": "file",
-                "name": "staking_integration.rs",
-                "path": "crates/zbx-contracts/tests/staking_integration.rs",
-                "ext": "rs",
-                "size": 9508
-              }
-            ]
-          },
-          {
             "type": "file",
             "name": "Cargo.toml",
             "path": "crates/zbx-contracts/Cargo.toml",
@@ -2438,6 +1325,20 @@
         "name": "zbx-crypto",
         "path": "crates/zbx-crypto",
         "children": [
+          {
+            "type": "dir",
+            "name": "tests",
+            "path": "crates/zbx-crypto/tests",
+            "children": [
+              {
+                "type": "file",
+                "name": "task4_kzg_setup_integration.rs",
+                "path": "crates/zbx-crypto/tests/task4_kzg_setup_integration.rs",
+                "ext": "rs",
+                "size": 6496
+              }
+            ]
+          },
           {
             "type": "dir",
             "name": "examples",
@@ -2530,20 +1431,6 @@
             ]
           },
           {
-            "type": "dir",
-            "name": "tests",
-            "path": "crates/zbx-crypto/tests",
-            "children": [
-              {
-                "type": "file",
-                "name": "task4_kzg_setup_integration.rs",
-                "path": "crates/zbx-crypto/tests/task4_kzg_setup_integration.rs",
-                "ext": "rs",
-                "size": 6496
-              }
-            ]
-          },
-          {
             "type": "file",
             "name": "Cargo.toml",
             "path": "crates/zbx-crypto/Cargo.toml",
@@ -2627,6 +1514,55 @@
         "name": "zbx-evm",
         "path": "crates/zbx-evm",
         "children": [
+          {
+            "type": "dir",
+            "name": "tests",
+            "path": "crates/zbx-evm/tests",
+            "children": [
+              {
+                "type": "file",
+                "name": "call_family.rs",
+                "path": "crates/zbx-evm/tests/call_family.rs",
+                "ext": "rs",
+                "size": 30724
+              },
+              {
+                "type": "file",
+                "name": "evm_opcodes.rs",
+                "path": "crates/zbx-evm/tests/evm_opcodes.rs",
+                "ext": "rs",
+                "size": 14925
+              },
+              {
+                "type": "file",
+                "name": "precompile_0c_oracle.rs",
+                "path": "crates/zbx-evm/tests/precompile_0c_oracle.rs",
+                "ext": "rs",
+                "size": 3372
+              },
+              {
+                "type": "file",
+                "name": "precompile_0e_vrf.rs",
+                "path": "crates/zbx-evm/tests/precompile_0e_vrf.rs",
+                "ext": "rs",
+                "size": 3612
+              },
+              {
+                "type": "file",
+                "name": "precompile_0f_vault.rs",
+                "path": "crates/zbx-evm/tests/precompile_0f_vault.rs",
+                "ext": "rs",
+                "size": 3898
+              },
+              {
+                "type": "file",
+                "name": "task4_kzg_precompile.rs",
+                "path": "crates/zbx-evm/tests/task4_kzg_precompile.rs",
+                "ext": "rs",
+                "size": 5735
+              }
+            ]
+          },
           {
             "type": "dir",
             "name": "src",
@@ -2754,55 +1690,6 @@
             ]
           },
           {
-            "type": "dir",
-            "name": "tests",
-            "path": "crates/zbx-evm/tests",
-            "children": [
-              {
-                "type": "file",
-                "name": "call_family.rs",
-                "path": "crates/zbx-evm/tests/call_family.rs",
-                "ext": "rs",
-                "size": 30724
-              },
-              {
-                "type": "file",
-                "name": "evm_opcodes.rs",
-                "path": "crates/zbx-evm/tests/evm_opcodes.rs",
-                "ext": "rs",
-                "size": 14925
-              },
-              {
-                "type": "file",
-                "name": "precompile_0c_oracle.rs",
-                "path": "crates/zbx-evm/tests/precompile_0c_oracle.rs",
-                "ext": "rs",
-                "size": 3372
-              },
-              {
-                "type": "file",
-                "name": "precompile_0e_vrf.rs",
-                "path": "crates/zbx-evm/tests/precompile_0e_vrf.rs",
-                "ext": "rs",
-                "size": 3612
-              },
-              {
-                "type": "file",
-                "name": "precompile_0f_vault.rs",
-                "path": "crates/zbx-evm/tests/precompile_0f_vault.rs",
-                "ext": "rs",
-                "size": 3898
-              },
-              {
-                "type": "file",
-                "name": "task4_kzg_precompile.rs",
-                "path": "crates/zbx-evm/tests/task4_kzg_precompile.rs",
-                "ext": "rs",
-                "size": 5735
-              }
-            ]
-          },
-          {
             "type": "file",
             "name": "Cargo.toml",
             "path": "crates/zbx-evm/Cargo.toml",
@@ -2816,6 +1703,41 @@
         "name": "zbx-execution",
         "path": "crates/zbx-execution",
         "children": [
+          {
+            "type": "dir",
+            "name": "tests",
+            "path": "crates/zbx-execution/tests",
+            "children": [
+              {
+                "type": "file",
+                "name": "eip6780.rs",
+                "path": "crates/zbx-execution/tests/eip6780.rs",
+                "ext": "rs",
+                "size": 18854
+              },
+              {
+                "type": "file",
+                "name": "state_root_mpt.rs",
+                "path": "crates/zbx-execution/tests/state_root_mpt.rs",
+                "ext": "rs",
+                "size": 11087
+              },
+              {
+                "type": "file",
+                "name": "state_root_persistent.rs",
+                "path": "crates/zbx-execution/tests/state_root_persistent.rs",
+                "ext": "rs",
+                "size": 12779
+              },
+              {
+                "type": "file",
+                "name": "zvm_e2e.rs",
+                "path": "crates/zbx-execution/tests/zvm_e2e.rs",
+                "ext": "rs",
+                "size": 16477
+              }
+            ]
+          },
           {
             "type": "dir",
             "name": "src",
@@ -2883,41 +1805,6 @@
                 "path": "crates/zbx-execution/src/verifier.rs",
                 "ext": "rs",
                 "size": 7072
-              }
-            ]
-          },
-          {
-            "type": "dir",
-            "name": "tests",
-            "path": "crates/zbx-execution/tests",
-            "children": [
-              {
-                "type": "file",
-                "name": "eip6780.rs",
-                "path": "crates/zbx-execution/tests/eip6780.rs",
-                "ext": "rs",
-                "size": 18854
-              },
-              {
-                "type": "file",
-                "name": "state_root_mpt.rs",
-                "path": "crates/zbx-execution/tests/state_root_mpt.rs",
-                "ext": "rs",
-                "size": 11087
-              },
-              {
-                "type": "file",
-                "name": "state_root_persistent.rs",
-                "path": "crates/zbx-execution/tests/state_root_persistent.rs",
-                "ext": "rs",
-                "size": 12779
-              },
-              {
-                "type": "file",
-                "name": "zvm_e2e.rs",
-                "path": "crates/zbx-execution/tests/zvm_e2e.rs",
-                "ext": "rs",
-                "size": 16477
               }
             ]
           },
@@ -5247,6 +4134,34 @@
         "children": [
           {
             "type": "dir",
+            "name": "tests",
+            "path": "crates/zbx-pruner/tests",
+            "children": [
+              {
+                "type": "file",
+                "name": "prune_1k_stress.rs",
+                "path": "crates/zbx-pruner/tests/prune_1k_stress.rs",
+                "ext": "rs",
+                "size": 10678
+              },
+              {
+                "type": "file",
+                "name": "prune_basic.rs",
+                "path": "crates/zbx-pruner/tests/prune_basic.rs",
+                "ext": "rs",
+                "size": 10724
+              },
+              {
+                "type": "file",
+                "name": "prune_with_lock.rs",
+                "path": "crates/zbx-pruner/tests/prune_with_lock.rs",
+                "ext": "rs",
+                "size": 7656
+              }
+            ]
+          },
+          {
+            "type": "dir",
             "name": "src",
             "path": "crates/zbx-pruner/src",
             "children": [
@@ -5277,34 +4192,6 @@
                 "path": "crates/zbx-pruner/src/state_pruner.rs",
                 "ext": "rs",
                 "size": 5663
-              }
-            ]
-          },
-          {
-            "type": "dir",
-            "name": "tests",
-            "path": "crates/zbx-pruner/tests",
-            "children": [
-              {
-                "type": "file",
-                "name": "prune_1k_stress.rs",
-                "path": "crates/zbx-pruner/tests/prune_1k_stress.rs",
-                "ext": "rs",
-                "size": 10678
-              },
-              {
-                "type": "file",
-                "name": "prune_basic.rs",
-                "path": "crates/zbx-pruner/tests/prune_basic.rs",
-                "ext": "rs",
-                "size": 10724
-              },
-              {
-                "type": "file",
-                "name": "prune_with_lock.rs",
-                "path": "crates/zbx-pruner/tests/prune_with_lock.rs",
-                "ext": "rs",
-                "size": 7656
               }
             ]
           },
@@ -5373,6 +4260,27 @@
         "children": [
           {
             "type": "dir",
+            "name": "tests",
+            "path": "crates/zbx-rlp/tests",
+            "children": [
+              {
+                "type": "file",
+                "name": "proptest_rlp.proptest-regressions",
+                "path": "crates/zbx-rlp/tests/proptest_rlp.proptest-regressions",
+                "ext": "proptest-regressions",
+                "size": 436
+              },
+              {
+                "type": "file",
+                "name": "proptest_rlp.rs",
+                "path": "crates/zbx-rlp/tests/proptest_rlp.rs",
+                "ext": "rs",
+                "size": 4346
+              }
+            ]
+          },
+          {
+            "type": "dir",
             "name": "src",
             "path": "crates/zbx-rlp/src",
             "children": [
@@ -5410,27 +4318,6 @@
                 "path": "crates/zbx-rlp/src/stream.rs",
                 "ext": "rs",
                 "size": 998
-              }
-            ]
-          },
-          {
-            "type": "dir",
-            "name": "tests",
-            "path": "crates/zbx-rlp/tests",
-            "children": [
-              {
-                "type": "file",
-                "name": "proptest_rlp.proptest-regressions",
-                "path": "crates/zbx-rlp/tests/proptest_rlp.proptest-regressions",
-                "ext": "proptest-regressions",
-                "size": 436
-              },
-              {
-                "type": "file",
-                "name": "proptest_rlp.rs",
-                "path": "crates/zbx-rlp/tests/proptest_rlp.rs",
-                "ext": "rs",
-                "size": 4346
               }
             ]
           },
@@ -5856,6 +4743,34 @@
         "children": [
           {
             "type": "dir",
+            "name": "tests",
+            "path": "crates/zbx-staking/tests",
+            "children": [
+              {
+                "type": "file",
+                "name": "pass18_bls_pop.rs",
+                "path": "crates/zbx-staking/tests/pass18_bls_pop.rs",
+                "ext": "rs",
+                "size": 4683
+              },
+              {
+                "type": "file",
+                "name": "staking_executor_e2e.rs",
+                "path": "crates/zbx-staking/tests/staking_executor_e2e.rs",
+                "ext": "rs",
+                "size": 9799
+              },
+              {
+                "type": "file",
+                "name": "staking_pipeline.rs",
+                "path": "crates/zbx-staking/tests/staking_pipeline.rs",
+                "ext": "rs",
+                "size": 9048
+              }
+            ]
+          },
+          {
+            "type": "dir",
             "name": "src",
             "path": "crates/zbx-staking/src",
             "children": [
@@ -5995,34 +4910,6 @@
             ]
           },
           {
-            "type": "dir",
-            "name": "tests",
-            "path": "crates/zbx-staking/tests",
-            "children": [
-              {
-                "type": "file",
-                "name": "pass18_bls_pop.rs",
-                "path": "crates/zbx-staking/tests/pass18_bls_pop.rs",
-                "ext": "rs",
-                "size": 4683
-              },
-              {
-                "type": "file",
-                "name": "staking_executor_e2e.rs",
-                "path": "crates/zbx-staking/tests/staking_executor_e2e.rs",
-                "ext": "rs",
-                "size": 9799
-              },
-              {
-                "type": "file",
-                "name": "staking_pipeline.rs",
-                "path": "crates/zbx-staking/tests/staking_pipeline.rs",
-                "ext": "rs",
-                "size": 9048
-              }
-            ]
-          },
-          {
             "type": "file",
             "name": "Cargo.toml",
             "path": "crates/zbx-staking/Cargo.toml",
@@ -6036,6 +4923,27 @@
         "name": "zbx-state",
         "path": "crates/zbx-state",
         "children": [
+          {
+            "type": "dir",
+            "name": "tests",
+            "path": "crates/zbx-state/tests",
+            "children": [
+              {
+                "type": "file",
+                "name": "state_root_mpt.rs",
+                "path": "crates/zbx-state/tests/state_root_mpt.rs",
+                "ext": "rs",
+                "size": 10870
+              },
+              {
+                "type": "file",
+                "name": "trie_adapter.rs",
+                "path": "crates/zbx-state/tests/trie_adapter.rs",
+                "ext": "rs",
+                "size": 12286
+              }
+            ]
+          },
           {
             "type": "dir",
             "name": "src",
@@ -6135,27 +5043,6 @@
             ]
           },
           {
-            "type": "dir",
-            "name": "tests",
-            "path": "crates/zbx-state/tests",
-            "children": [
-              {
-                "type": "file",
-                "name": "state_root_mpt.rs",
-                "path": "crates/zbx-state/tests/state_root_mpt.rs",
-                "ext": "rs",
-                "size": 10870
-              },
-              {
-                "type": "file",
-                "name": "trie_adapter.rs",
-                "path": "crates/zbx-state/tests/trie_adapter.rs",
-                "ext": "rs",
-                "size": 12286
-              }
-            ]
-          },
-          {
             "type": "file",
             "name": "Cargo.toml",
             "path": "crates/zbx-state/Cargo.toml",
@@ -6225,6 +5112,20 @@
         "name": "zbx-storage",
         "path": "crates/zbx-storage",
         "children": [
+          {
+            "type": "dir",
+            "name": "tests",
+            "path": "crates/zbx-storage/tests",
+            "children": [
+              {
+                "type": "file",
+                "name": "slash_burn.rs",
+                "path": "crates/zbx-storage/tests/slash_burn.rs",
+                "ext": "rs",
+                "size": 3170
+              }
+            ]
+          },
           {
             "type": "dir",
             "name": "src",
@@ -6310,20 +5211,6 @@
             ]
           },
           {
-            "type": "dir",
-            "name": "tests",
-            "path": "crates/zbx-storage/tests",
-            "children": [
-              {
-                "type": "file",
-                "name": "slash_burn.rs",
-                "path": "crates/zbx-storage/tests/slash_burn.rs",
-                "ext": "rs",
-                "size": 3170
-              }
-            ]
-          },
-          {
             "type": "file",
             "name": "Cargo.toml",
             "path": "crates/zbx-storage/Cargo.toml",
@@ -6337,6 +5224,20 @@
         "name": "zbx-sync",
         "path": "crates/zbx-sync",
         "children": [
+          {
+            "type": "dir",
+            "name": "tests",
+            "path": "crates/zbx-sync/tests",
+            "children": [
+              {
+                "type": "file",
+                "name": "snapshot_binding.rs",
+                "path": "crates/zbx-sync/tests/snapshot_binding.rs",
+                "ext": "rs",
+                "size": 19947
+              }
+            ]
+          },
           {
             "type": "dir",
             "name": "src",
@@ -6453,20 +5354,6 @@
                 "path": "crates/zbx-sync/src/snap_sync.rs",
                 "ext": "rs",
                 "size": 9862
-              }
-            ]
-          },
-          {
-            "type": "dir",
-            "name": "tests",
-            "path": "crates/zbx-sync/tests",
-            "children": [
-              {
-                "type": "file",
-                "name": "snapshot_binding.rs",
-                "path": "crates/zbx-sync/tests/snapshot_binding.rs",
-                "ext": "rs",
-                "size": 19947
               }
             ]
           },
@@ -6689,6 +5576,41 @@
         "children": [
           {
             "type": "dir",
+            "name": "tests",
+            "path": "crates/zbx-trie/tests",
+            "children": [
+              {
+                "type": "file",
+                "name": "repro_short_keys.rs",
+                "path": "crates/zbx-trie/tests/repro_short_keys.rs",
+                "ext": "rs",
+                "size": 1297
+              },
+              {
+                "type": "file",
+                "name": "trie_basic.rs",
+                "path": "crates/zbx-trie/tests/trie_basic.rs",
+                "ext": "rs",
+                "size": 14330
+              },
+              {
+                "type": "file",
+                "name": "trie_proptest.proptest-regressions",
+                "path": "crates/zbx-trie/tests/trie_proptest.proptest-regressions",
+                "ext": "proptest-regressions",
+                "size": 940
+              },
+              {
+                "type": "file",
+                "name": "trie_proptest.rs",
+                "path": "crates/zbx-trie/tests/trie_proptest.rs",
+                "ext": "rs",
+                "size": 18273
+              }
+            ]
+          },
+          {
+            "type": "dir",
             "name": "src",
             "path": "crates/zbx-trie/src",
             "children": [
@@ -6754,41 +5676,6 @@
                 "path": "crates/zbx-trie/src/trie.rs",
                 "ext": "rs",
                 "size": 22844
-              }
-            ]
-          },
-          {
-            "type": "dir",
-            "name": "tests",
-            "path": "crates/zbx-trie/tests",
-            "children": [
-              {
-                "type": "file",
-                "name": "repro_short_keys.rs",
-                "path": "crates/zbx-trie/tests/repro_short_keys.rs",
-                "ext": "rs",
-                "size": 1297
-              },
-              {
-                "type": "file",
-                "name": "trie_basic.rs",
-                "path": "crates/zbx-trie/tests/trie_basic.rs",
-                "ext": "rs",
-                "size": 14330
-              },
-              {
-                "type": "file",
-                "name": "trie_proptest.proptest-regressions",
-                "path": "crates/zbx-trie/tests/trie_proptest.proptest-regressions",
-                "ext": "proptest-regressions",
-                "size": 940
-              },
-              {
-                "type": "file",
-                "name": "trie_proptest.rs",
-                "path": "crates/zbx-trie/tests/trie_proptest.rs",
-                "ext": "rs",
-                "size": 18273
               }
             ]
           },
@@ -7655,6 +6542,62 @@
         "children": [
           {
             "type": "dir",
+            "name": "tests",
+            "path": "crates/zbx-zvm/tests",
+            "children": [
+              {
+                "type": "file",
+                "name": "pass16_u256_opcodes.rs",
+                "path": "crates/zbx-zvm/tests/pass16_u256_opcodes.rs",
+                "ext": "rs",
+                "size": 12870
+              },
+              {
+                "type": "file",
+                "name": "pass18_transient_and_header.rs",
+                "path": "crates/zbx-zvm/tests/pass18_transient_and_header.rs",
+                "ext": "rs",
+                "size": 3674
+              },
+              {
+                "type": "file",
+                "name": "precompile_0c_oracle.rs",
+                "path": "crates/zbx-zvm/tests/precompile_0c_oracle.rs",
+                "ext": "rs",
+                "size": 4652
+              },
+              {
+                "type": "file",
+                "name": "precompile_0e_vrf.rs",
+                "path": "crates/zbx-zvm/tests/precompile_0e_vrf.rs",
+                "ext": "rs",
+                "size": 1207
+              },
+              {
+                "type": "file",
+                "name": "precompile_0f_vault.rs",
+                "path": "crates/zbx-zvm/tests/precompile_0f_vault.rs",
+                "ext": "rs",
+                "size": 9618
+              },
+              {
+                "type": "file",
+                "name": "proptest_zvm.rs",
+                "path": "crates/zbx-zvm/tests/proptest_zvm.rs",
+                "ext": "rs",
+                "size": 4845
+              },
+              {
+                "type": "file",
+                "name": "task4_kzg_precompile.rs",
+                "path": "crates/zbx-zvm/tests/task4_kzg_precompile.rs",
+                "ext": "rs",
+                "size": 8208
+              }
+            ]
+          },
+          {
+            "type": "dir",
             "name": "src",
             "path": "crates/zbx-zvm/src",
             "children": [
@@ -7759,62 +6702,6 @@
             ]
           },
           {
-            "type": "dir",
-            "name": "tests",
-            "path": "crates/zbx-zvm/tests",
-            "children": [
-              {
-                "type": "file",
-                "name": "pass16_u256_opcodes.rs",
-                "path": "crates/zbx-zvm/tests/pass16_u256_opcodes.rs",
-                "ext": "rs",
-                "size": 12870
-              },
-              {
-                "type": "file",
-                "name": "pass18_transient_and_header.rs",
-                "path": "crates/zbx-zvm/tests/pass18_transient_and_header.rs",
-                "ext": "rs",
-                "size": 3674
-              },
-              {
-                "type": "file",
-                "name": "precompile_0c_oracle.rs",
-                "path": "crates/zbx-zvm/tests/precompile_0c_oracle.rs",
-                "ext": "rs",
-                "size": 4652
-              },
-              {
-                "type": "file",
-                "name": "precompile_0e_vrf.rs",
-                "path": "crates/zbx-zvm/tests/precompile_0e_vrf.rs",
-                "ext": "rs",
-                "size": 1207
-              },
-              {
-                "type": "file",
-                "name": "precompile_0f_vault.rs",
-                "path": "crates/zbx-zvm/tests/precompile_0f_vault.rs",
-                "ext": "rs",
-                "size": 9618
-              },
-              {
-                "type": "file",
-                "name": "proptest_zvm.rs",
-                "path": "crates/zbx-zvm/tests/proptest_zvm.rs",
-                "ext": "rs",
-                "size": 4845
-              },
-              {
-                "type": "file",
-                "name": "task4_kzg_precompile.rs",
-                "path": "crates/zbx-zvm/tests/task4_kzg_precompile.rs",
-                "ext": "rs",
-                "size": 8208
-              }
-            ]
-          },
-          {
             "type": "file",
             "name": "Cargo.toml",
             "path": "crates/zbx-zvm/Cargo.toml",
@@ -7834,134 +6721,1198 @@
   },
   {
     "type": "dir",
-    "name": "deploy",
-    "path": "deploy",
+    "name": "contracts",
+    "path": "contracts",
     "children": [
       {
         "type": "dir",
-        "name": "monitoring",
-        "path": "deploy/monitoring",
+        "name": "interfaces",
+        "path": "contracts/interfaces",
         "children": [
           {
             "type": "file",
-            "name": "prometheus.yml",
-            "path": "deploy/monitoring/prometheus.yml",
-            "ext": "yml",
-            "size": 359
-          }
-        ]
-      },
-      {
-        "type": "dir",
-        "name": "nginx",
-        "path": "deploy/nginx",
-        "children": [
-          {
-            "type": "file",
-            "name": "zbx-rpc.conf",
-            "path": "deploy/nginx/zbx-rpc.conf",
-            "ext": "conf",
-            "size": 5164
-          }
-        ]
-      },
-      {
-        "type": "dir",
-        "name": "scripts",
-        "path": "deploy/scripts",
-        "children": [
-          {
-            "type": "file",
-            "name": "deploy.sh",
-            "path": "deploy/scripts/deploy.sh",
-            "ext": "sh",
-            "size": 2672
-          }
-        ]
-      },
-      {
-        "type": "dir",
-        "name": "systemd",
-        "path": "deploy/systemd",
-        "children": [
-          {
-            "type": "file",
-            "name": "zbx-mainnet.service",
-            "path": "deploy/systemd/zbx-mainnet.service",
-            "ext": "service",
-            "size": 889
+            "name": "IBridgeMultisig.sol",
+            "path": "contracts/interfaces/IBridgeMultisig.sol",
+            "ext": "sol",
+            "size": 4306
           },
           {
             "type": "file",
-            "name": "zbx-testnet.service",
-            "path": "deploy/systemd/zbx-testnet.service",
-            "ext": "service",
-            "size": 848
+            "name": "IBridgeVault.sol",
+            "path": "contracts/interfaces/IBridgeVault.sol",
+            "ext": "sol",
+            "size": 3567
+          },
+          {
+            "type": "file",
+            "name": "IERC3156FlashBorrower.sol",
+            "path": "contracts/interfaces/IERC3156FlashBorrower.sol",
+            "ext": "sol",
+            "size": 2146
+          },
+          {
+            "type": "file",
+            "name": "IERC3156FlashLender.sol",
+            "path": "contracts/interfaces/IERC3156FlashLender.sol",
+            "ext": "sol",
+            "size": 2728
+          },
+          {
+            "type": "file",
+            "name": "IZBX.sol",
+            "path": "contracts/interfaces/IZBX.sol",
+            "ext": "sol",
+            "size": 3831
+          },
+          {
+            "type": "file",
+            "name": "IZbxAMM.sol",
+            "path": "contracts/interfaces/IZbxAMM.sol",
+            "ext": "sol",
+            "size": 1216
+          },
+          {
+            "type": "file",
+            "name": "IZbxEntryPoint.sol",
+            "path": "contracts/interfaces/IZbxEntryPoint.sol",
+            "ext": "sol",
+            "size": 909
+          },
+          {
+            "type": "file",
+            "name": "IZbxFlashLoan.sol",
+            "path": "contracts/interfaces/IZbxFlashLoan.sol",
+            "ext": "sol",
+            "size": 772
+          },
+          {
+            "type": "file",
+            "name": "IZBXGov.sol",
+            "path": "contracts/interfaces/IZBXGov.sol",
+            "ext": "sol",
+            "size": 1615
+          },
+          {
+            "type": "file",
+            "name": "IZbxGovernor.sol",
+            "path": "contracts/interfaces/IZbxGovernor.sol",
+            "ext": "sol",
+            "size": 1836
+          },
+          {
+            "type": "file",
+            "name": "IZbxLending.sol",
+            "path": "contracts/interfaces/IZbxLending.sol",
+            "ext": "sol",
+            "size": 1785
+          },
+          {
+            "type": "file",
+            "name": "IZbxOracle.sol",
+            "path": "contracts/interfaces/IZbxOracle.sol",
+            "ext": "sol",
+            "size": 914
+          },
+          {
+            "type": "file",
+            "name": "IZbxPayId.sol",
+            "path": "contracts/interfaces/IZbxPayId.sol",
+            "ext": "sol",
+            "size": 1039
+          },
+          {
+            "type": "file",
+            "name": "IZbxStaking.sol",
+            "path": "contracts/interfaces/IZbxStaking.sol",
+            "ext": "sol",
+            "size": 1413
+          },
+          {
+            "type": "file",
+            "name": "IZbxStarkVerifier.sol",
+            "path": "contracts/interfaces/IZbxStarkVerifier.sol",
+            "ext": "sol",
+            "size": 1519
+          },
+          {
+            "type": "file",
+            "name": "IZbxTimelock.sol",
+            "path": "contracts/interfaces/IZbxTimelock.sol",
+            "ext": "sol",
+            "size": 4503
+          },
+          {
+            "type": "file",
+            "name": "IZbxTvlOracle.sol",
+            "path": "contracts/interfaces/IZbxTvlOracle.sol",
+            "ext": "sol",
+            "size": 9311
+          },
+          {
+            "type": "file",
+            "name": "IZbxTwapOracle.sol",
+            "path": "contracts/interfaces/IZbxTwapOracle.sol",
+            "ext": "sol",
+            "size": 7632
+          },
+          {
+            "type": "file",
+            "name": "IZRC20.sol",
+            "path": "contracts/interfaces/IZRC20.sol",
+            "ext": "sol",
+            "size": 4478
+          },
+          {
+            "type": "file",
+            "name": "IZRC20Burnable.sol",
+            "path": "contracts/interfaces/IZRC20Burnable.sol",
+            "ext": "sol",
+            "size": 477
+          },
+          {
+            "type": "file",
+            "name": "IZRC20Freezable.sol",
+            "path": "contracts/interfaces/IZRC20Freezable.sol",
+            "ext": "sol",
+            "size": 1776
+          },
+          {
+            "type": "file",
+            "name": "IZRC20Lockable.sol",
+            "path": "contracts/interfaces/IZRC20Lockable.sol",
+            "ext": "sol",
+            "size": 2524
+          },
+          {
+            "type": "file",
+            "name": "IZRC20Mintable.sol",
+            "path": "contracts/interfaces/IZRC20Mintable.sol",
+            "ext": "sol",
+            "size": 723
+          },
+          {
+            "type": "file",
+            "name": "IZRC721.sol",
+            "path": "contracts/interfaces/IZRC721.sol",
+            "ext": "sol",
+            "size": 3489
+          },
+          {
+            "type": "file",
+            "name": "IZUSD.sol",
+            "path": "contracts/interfaces/IZUSD.sol",
+            "ext": "sol",
+            "size": 1404
+          },
+          {
+            "type": "file",
+            "name": "IZusdVault.sol",
+            "path": "contracts/interfaces/IZusdVault.sol",
+            "ext": "sol",
+            "size": 3137
+          }
+        ]
+      },
+      {
+        "type": "dir",
+        "name": "libraries",
+        "path": "contracts/libraries",
+        "children": [
+          {
+            "type": "file",
+            "name": "FixedPoint.sol",
+            "path": "contracts/libraries/FixedPoint.sol",
+            "ext": "sol",
+            "size": 3070
+          },
+          {
+            "type": "file",
+            "name": "GoldilocksField.sol",
+            "path": "contracts/libraries/GoldilocksField.sol",
+            "ext": "sol",
+            "size": 5063
+          },
+          {
+            "type": "file",
+            "name": "Governable.sol",
+            "path": "contracts/libraries/Governable.sol",
+            "ext": "sol",
+            "size": 5764
+          },
+          {
+            "type": "file",
+            "name": "MerklePatriciaProof.sol",
+            "path": "contracts/libraries/MerklePatriciaProof.sol",
+            "ext": "sol",
+            "size": 11575
+          },
+          {
+            "type": "file",
+            "name": "ReentrancyGuard.sol",
+            "path": "contracts/libraries/ReentrancyGuard.sol",
+            "ext": "sol",
+            "size": 2284
+          },
+          {
+            "type": "file",
+            "name": "RlpReader.sol",
+            "path": "contracts/libraries/RlpReader.sol",
+            "ext": "sol",
+            "size": 12078
+          },
+          {
+            "type": "file",
+            "name": "SafeCast.sol",
+            "path": "contracts/libraries/SafeCast.sol",
+            "ext": "sol",
+            "size": 2381
+          },
+          {
+            "type": "file",
+            "name": "SafeERC20.sol",
+            "path": "contracts/libraries/SafeERC20.sol",
+            "ext": "sol",
+            "size": 3550
+          },
+          {
+            "type": "file",
+            "name": "StarkFri.sol",
+            "path": "contracts/libraries/StarkFri.sol",
+            "ext": "sol",
+            "size": 9951
+          },
+          {
+            "type": "file",
+            "name": "StarkMerkle.sol",
+            "path": "contracts/libraries/StarkMerkle.sol",
+            "ext": "sol",
+            "size": 3728
+          },
+          {
+            "type": "file",
+            "name": "StarkTranscript.sol",
+            "path": "contracts/libraries/StarkTranscript.sol",
+            "ext": "sol",
+            "size": 5183
+          },
+          {
+            "type": "file",
+            "name": "ZvmOpcodes.sol",
+            "path": "contracts/libraries/ZvmOpcodes.sol",
+            "ext": "sol",
+            "size": 4933
+          }
+        ]
+      },
+      {
+        "type": "dir",
+        "name": "randomness",
+        "path": "contracts/randomness",
+        "children": [
+          {
+            "type": "file",
+            "name": "ZbxRandomBeacon.sol",
+            "path": "contracts/randomness/ZbxRandomBeacon.sol",
+            "ext": "sol",
+            "size": 4109
+          }
+        ]
+      },
+      {
+        "type": "dir",
+        "name": "test",
+        "path": "contracts/test",
+        "children": [
+          {
+            "type": "file",
+            "name": "Erc3156FlashMint.t.sol",
+            "path": "contracts/test/Erc3156FlashMint.t.sol",
+            "ext": "sol",
+            "size": 16036
+          },
+          {
+            "type": "file",
+            "name": "GovernorVotesIntegration.t.sol",
+            "path": "contracts/test/GovernorVotesIntegration.t.sol",
+            "ext": "sol",
+            "size": 16155
+          },
+          {
+            "type": "file",
+            "name": "MerklePatriciaProof.t.sol",
+            "path": "contracts/test/MerklePatriciaProof.t.sol",
+            "ext": "sol",
+            "size": 7180
+          },
+          {
+            "type": "file",
+            "name": "Ownable2Step.t.sol",
+            "path": "contracts/test/Ownable2Step.t.sol",
+            "ext": "sol",
+            "size": 8084
+          },
+          {
+            "type": "file",
+            "name": "Ownable2StepMigration.t.sol",
+            "path": "contracts/test/Ownable2StepMigration.t.sol",
+            "ext": "sol",
+            "size": 10098
+          },
+          {
+            "type": "file",
+            "name": "PayableCallMigration.t.sol",
+            "path": "contracts/test/PayableCallMigration.t.sol",
+            "ext": "sol",
+            "size": 18584
+          },
+          {
+            "type": "file",
+            "name": "SupportsInterface.t.sol",
+            "path": "contracts/test/SupportsInterface.t.sol",
+            "ext": "sol",
+            "size": 8543
+          },
+          {
+            "type": "file",
+            "name": "Tier2Fixes.t.sol",
+            "path": "contracts/test/Tier2Fixes.t.sol",
+            "ext": "sol",
+            "size": 20386
+          },
+          {
+            "type": "file",
+            "name": "ZbxAMM.t.sol",
+            "path": "contracts/test/ZbxAMM.t.sol",
+            "ext": "sol",
+            "size": 2996
+          },
+          {
+            "type": "file",
+            "name": "ZbxEntryPoint.t.sol",
+            "path": "contracts/test/ZbxEntryPoint.t.sol",
+            "ext": "sol",
+            "size": 2050
+          },
+          {
+            "type": "file",
+            "name": "ZbxStarkVerifier.t.sol",
+            "path": "contracts/test/ZbxStarkVerifier.t.sol",
+            "ext": "sol",
+            "size": 9267
+          },
+          {
+            "type": "file",
+            "name": "ZbxTvlOracle.t.sol",
+            "path": "contracts/test/ZbxTvlOracle.t.sol",
+            "ext": "sol",
+            "size": 54773
+          },
+          {
+            "type": "file",
+            "name": "ZbxTwapOracle.t.sol",
+            "path": "contracts/test/ZbxTwapOracle.t.sol",
+            "ext": "sol",
+            "size": 18632
+          },
+          {
+            "type": "file",
+            "name": "ZRC20FreezeParity.t.sol",
+            "path": "contracts/test/ZRC20FreezeParity.t.sol",
+            "ext": "sol",
+            "size": 10351
+          },
+          {
+            "type": "file",
+            "name": "ZRC20TokenAdvanced.t.sol",
+            "path": "contracts/test/ZRC20TokenAdvanced.t.sol",
+            "ext": "sol",
+            "size": 29474
+          },
+          {
+            "type": "file",
+            "name": "ZUSD.t.sol",
+            "path": "contracts/test/ZUSD.t.sol",
+            "ext": "sol",
+            "size": 2234
+          },
+          {
+            "type": "file",
+            "name": "ZusdVaultRedemption.t.sol",
+            "path": "contracts/test/ZusdVaultRedemption.t.sol",
+            "ext": "sol",
+            "size": 36086
+          }
+        ]
+      },
+      {
+        "type": "dir",
+        "name": "tokens",
+        "path": "contracts/tokens",
+        "children": [
+          {
+            "type": "file",
+            "name": "WZBX.sol",
+            "path": "contracts/tokens/WZBX.sol",
+            "ext": "sol",
+            "size": 4391
+          },
+          {
+            "type": "file",
+            "name": "ZbxBNB.sol",
+            "path": "contracts/tokens/ZbxBNB.sol",
+            "ext": "sol",
+            "size": 2805
+          },
+          {
+            "type": "file",
+            "name": "ZbxBTC.sol",
+            "path": "contracts/tokens/ZbxBTC.sol",
+            "ext": "sol",
+            "size": 4210
+          },
+          {
+            "type": "file",
+            "name": "ZbxETH.sol",
+            "path": "contracts/tokens/ZbxETH.sol",
+            "ext": "sol",
+            "size": 3288
+          },
+          {
+            "type": "file",
+            "name": "ZBXGov.sol",
+            "path": "contracts/tokens/ZBXGov.sol",
+            "ext": "sol",
+            "size": 17618
+          },
+          {
+            "type": "file",
+            "name": "ZbxMATIC.sol",
+            "path": "contracts/tokens/ZbxMATIC.sol",
+            "ext": "sol",
+            "size": 2667
+          },
+          {
+            "type": "file",
+            "name": "ZbxSOL.sol",
+            "path": "contracts/tokens/ZbxSOL.sol",
+            "ext": "sol",
+            "size": 3352
+          },
+          {
+            "type": "file",
+            "name": "ZbxUSDC.sol",
+            "path": "contracts/tokens/ZbxUSDC.sol",
+            "ext": "sol",
+            "size": 3950
+          },
+          {
+            "type": "file",
+            "name": "ZbxUSDT.sol",
+            "path": "contracts/tokens/ZbxUSDT.sol",
+            "ext": "sol",
+            "size": 4941
+          }
+        ]
+      },
+      {
+        "type": "dir",
+        "name": "upgradeable",
+        "path": "contracts/upgradeable",
+        "children": [
+          {
+            "type": "file",
+            "name": "ZbxProxy.sol",
+            "path": "contracts/upgradeable/ZbxProxy.sol",
+            "ext": "sol",
+            "size": 3966
           }
         ]
       },
       {
         "type": "file",
-        "name": "DEPLOY_GUIDE.md",
-        "path": "deploy/DEPLOY_GUIDE.md",
-        "ext": "md",
-        "size": 6560
+        "name": "BridgeMultisig.sol",
+        "path": "contracts/BridgeMultisig.sol",
+        "ext": "sol",
+        "size": 19955
       },
       {
         "type": "file",
-        "name": "docker-compose.production.yml",
-        "path": "deploy/docker-compose.production.yml",
-        "ext": "yml",
-        "size": 3756
+        "name": "BridgeVault.sol",
+        "path": "contracts/BridgeVault.sol",
+        "ext": "sol",
+        "size": 17104
       },
       {
         "type": "file",
-        "name": "genesis-fill.sh",
-        "path": "deploy/genesis-fill.sh",
-        "ext": "sh",
-        "size": 8562
-      },
-      {
-        "type": "file",
-        "name": "mainnet-genesis.template.json",
-        "path": "deploy/mainnet-genesis.template.json",
-        "ext": "json",
-        "size": 9301
-      },
-      {
-        "type": "file",
-        "name": "mainnet.production.toml",
-        "path": "deploy/mainnet.production.toml",
+        "name": "foundry.toml",
+        "path": "contracts/foundry.toml",
         "ext": "toml",
-        "size": 1373
+        "size": 1144
       },
       {
         "type": "file",
-        "name": "vps-setup.sh",
-        "path": "deploy/vps-setup.sh",
-        "ext": "sh",
-        "size": 24039
+        "name": "Multicall3.sol",
+        "path": "contracts/Multicall3.sol",
+        "ext": "sol",
+        "size": 10202
+      },
+      {
+        "type": "file",
+        "name": "Ownable2Step.sol",
+        "path": "contracts/Ownable2Step.sol",
+        "ext": "sol",
+        "size": 6133
+      },
+      {
+        "type": "file",
+        "name": "README.md",
+        "path": "contracts/README.md",
+        "ext": "md",
+        "size": 5867
+      },
+      {
+        "type": "file",
+        "name": "RewardPool.sol",
+        "path": "contracts/RewardPool.sol",
+        "ext": "sol",
+        "size": 7689
+      },
+      {
+        "type": "file",
+        "name": "TokenRegistry.sol",
+        "path": "contracts/TokenRegistry.sol",
+        "ext": "sol",
+        "size": 9318
+      },
+      {
+        "type": "file",
+        "name": "ZbxAggregatorV3.sol",
+        "path": "contracts/ZbxAggregatorV3.sol",
+        "ext": "sol",
+        "size": 9900
+      },
+      {
+        "type": "file",
+        "name": "ZbxAMM.sol",
+        "path": "contracts/ZbxAMM.sol",
+        "ext": "sol",
+        "size": 23257
+      },
+      {
+        "type": "file",
+        "name": "ZbxAMMFactory.sol",
+        "path": "contracts/ZbxAMMFactory.sol",
+        "ext": "sol",
+        "size": 5489
+      },
+      {
+        "type": "file",
+        "name": "ZbxBridge.sol",
+        "path": "contracts/ZbxBridge.sol",
+        "ext": "sol",
+        "size": 22590
+      },
+      {
+        "type": "file",
+        "name": "ZbxBundler.sol",
+        "path": "contracts/ZbxBundler.sol",
+        "ext": "sol",
+        "size": 7901
+      },
+      {
+        "type": "file",
+        "name": "ZbxCardGame.sol",
+        "path": "contracts/ZbxCardGame.sol",
+        "ext": "sol",
+        "size": 15351
+      },
+      {
+        "type": "file",
+        "name": "ZbxContractFactory.sol",
+        "path": "contracts/ZbxContractFactory.sol",
+        "ext": "sol",
+        "size": 13904
+      },
+      {
+        "type": "file",
+        "name": "ZbxDatedFutures.sol",
+        "path": "contracts/ZbxDatedFutures.sol",
+        "ext": "sol",
+        "size": 19060
+      },
+      {
+        "type": "file",
+        "name": "ZbxEntryPoint.sol",
+        "path": "contracts/ZbxEntryPoint.sol",
+        "ext": "sol",
+        "size": 17137
+      },
+      {
+        "type": "file",
+        "name": "ZbxFaucet.sol",
+        "path": "contracts/ZbxFaucet.sol",
+        "ext": "sol",
+        "size": 3845
+      },
+      {
+        "type": "file",
+        "name": "ZbxFlashLoan.sol",
+        "path": "contracts/ZbxFlashLoan.sol",
+        "ext": "sol",
+        "size": 4606
+      },
+      {
+        "type": "file",
+        "name": "ZbxGameEscrow.sol",
+        "path": "contracts/ZbxGameEscrow.sol",
+        "ext": "sol",
+        "size": 11596
+      },
+      {
+        "type": "file",
+        "name": "ZbxGameItems.sol",
+        "path": "contracts/ZbxGameItems.sol",
+        "ext": "sol",
+        "size": 14239
+      },
+      {
+        "type": "file",
+        "name": "ZbxGovernor.sol",
+        "path": "contracts/ZbxGovernor.sol",
+        "ext": "sol",
+        "size": 24920
+      },
+      {
+        "type": "file",
+        "name": "ZbxGroth16Verifier.sol",
+        "path": "contracts/ZbxGroth16Verifier.sol",
+        "ext": "sol",
+        "size": 9708
+      },
+      {
+        "type": "file",
+        "name": "ZbxLaunchpad.sol",
+        "path": "contracts/ZbxLaunchpad.sol",
+        "ext": "sol",
+        "size": 18414
+      },
+      {
+        "type": "file",
+        "name": "ZbxLendingPool.sol",
+        "path": "contracts/ZbxLendingPool.sol",
+        "ext": "sol",
+        "size": 33783
+      },
+      {
+        "type": "file",
+        "name": "ZbxLiquidStaking.sol",
+        "path": "contracts/ZbxLiquidStaking.sol",
+        "ext": "sol",
+        "size": 9812
+      },
+      {
+        "type": "file",
+        "name": "ZbxMemeFactory.sol",
+        "path": "contracts/ZbxMemeFactory.sol",
+        "ext": "sol",
+        "size": 23726
+      },
+      {
+        "type": "file",
+        "name": "ZbxMemeToken.sol",
+        "path": "contracts/ZbxMemeToken.sol",
+        "ext": "sol",
+        "size": 14865
+      },
+      {
+        "type": "file",
+        "name": "ZbxMultisig.sol",
+        "path": "contracts/ZbxMultisig.sol",
+        "ext": "sol",
+        "size": 7219
+      },
+      {
+        "type": "file",
+        "name": "ZbxNameService.sol",
+        "path": "contracts/ZbxNameService.sol",
+        "ext": "sol",
+        "size": 16662
+      },
+      {
+        "type": "file",
+        "name": "ZbxNFT.sol",
+        "path": "contracts/ZbxNFT.sol",
+        "ext": "sol",
+        "size": 14274
+      },
+      {
+        "type": "file",
+        "name": "ZbxNftMarketplace.sol",
+        "path": "contracts/ZbxNftMarketplace.sol",
+        "ext": "sol",
+        "size": 8753
+      },
+      {
+        "type": "file",
+        "name": "ZbxOptions.sol",
+        "path": "contracts/ZbxOptions.sol",
+        "ext": "sol",
+        "size": 21163
+      },
+      {
+        "type": "file",
+        "name": "ZbxOracle.sol",
+        "path": "contracts/ZbxOracle.sol",
+        "ext": "sol",
+        "size": 10074
+      },
+      {
+        "type": "file",
+        "name": "ZbxOracleConsumer.sol",
+        "path": "contracts/ZbxOracleConsumer.sol",
+        "ext": "sol",
+        "size": 4336
+      },
+      {
+        "type": "file",
+        "name": "ZbxPayId.sol",
+        "path": "contracts/ZbxPayId.sol",
+        "ext": "sol",
+        "size": 14265
+      },
+      {
+        "type": "file",
+        "name": "ZbxPaymaster.sol",
+        "path": "contracts/ZbxPaymaster.sol",
+        "ext": "sol",
+        "size": 8261
+      },
+      {
+        "type": "file",
+        "name": "ZbxPaymentGateway.sol",
+        "path": "contracts/ZbxPaymentGateway.sol",
+        "ext": "sol",
+        "size": 19901
+      },
+      {
+        "type": "file",
+        "name": "ZbxPerpetuals.sol",
+        "path": "contracts/ZbxPerpetuals.sol",
+        "ext": "sol",
+        "size": 46868
+      },
+      {
+        "type": "file",
+        "name": "ZbxPredictionMarket.sol",
+        "path": "contracts/ZbxPredictionMarket.sol",
+        "ext": "sol",
+        "size": 14052
+      },
+      {
+        "type": "file",
+        "name": "ZbxRaffle.sol",
+        "path": "contracts/ZbxRaffle.sol",
+        "ext": "sol",
+        "size": 12789
+      },
+      {
+        "type": "file",
+        "name": "ZbxRewardDistributor.sol",
+        "path": "contracts/ZbxRewardDistributor.sol",
+        "ext": "sol",
+        "size": 4713
+      },
+      {
+        "type": "file",
+        "name": "ZbxRouter.sol",
+        "path": "contracts/ZbxRouter.sol",
+        "ext": "sol",
+        "size": 22895
+      },
+      {
+        "type": "file",
+        "name": "ZbxSmartWallet.sol",
+        "path": "contracts/ZbxSmartWallet.sol",
+        "ext": "sol",
+        "size": 11619
+      },
+      {
+        "type": "file",
+        "name": "ZbxSpotOrderBook.sol",
+        "path": "contracts/ZbxSpotOrderBook.sol",
+        "ext": "sol",
+        "size": 17943
+      },
+      {
+        "type": "file",
+        "name": "ZbxStaking.sol",
+        "path": "contracts/ZbxStaking.sol",
+        "ext": "sol",
+        "size": 20286
+      },
+      {
+        "type": "file",
+        "name": "ZbxStarkVerifier.sol",
+        "path": "contracts/ZbxStarkVerifier.sol",
+        "ext": "sol",
+        "size": 11908
+      },
+      {
+        "type": "file",
+        "name": "ZbxTimelock.sol",
+        "path": "contracts/ZbxTimelock.sol",
+        "ext": "sol",
+        "size": 7834
+      },
+      {
+        "type": "file",
+        "name": "ZbxTimelockController.sol",
+        "path": "contracts/ZbxTimelockController.sol",
+        "ext": "sol",
+        "size": 4115
+      },
+      {
+        "type": "file",
+        "name": "ZbxTvlOracle.sol",
+        "path": "contracts/ZbxTvlOracle.sol",
+        "ext": "sol",
+        "size": 36230
+      },
+      {
+        "type": "file",
+        "name": "ZbxTwapOracle.sol",
+        "path": "contracts/ZbxTwapOracle.sol",
+        "ext": "sol",
+        "size": 14780
+      },
+      {
+        "type": "file",
+        "name": "ZbxVaultRegistry.sol",
+        "path": "contracts/ZbxVaultRegistry.sol",
+        "ext": "sol",
+        "size": 2815
+      },
+      {
+        "type": "file",
+        "name": "ZbxVerifier.sol",
+        "path": "contracts/ZbxVerifier.sol",
+        "ext": "sol",
+        "size": 23667
+      },
+      {
+        "type": "file",
+        "name": "ZbxVRF.sol",
+        "path": "contracts/ZbxVRF.sol",
+        "ext": "sol",
+        "size": 8801
+      },
+      {
+        "type": "file",
+        "name": "ZbxYieldOptimizer.sol",
+        "path": "contracts/ZbxYieldOptimizer.sol",
+        "ext": "sol",
+        "size": 10763
+      },
+      {
+        "type": "file",
+        "name": "ZRC20.sol",
+        "path": "contracts/ZRC20.sol",
+        "ext": "sol",
+        "size": 11305
+      },
+      {
+        "type": "file",
+        "name": "ZRC20Airdrop.sol",
+        "path": "contracts/ZRC20Airdrop.sol",
+        "ext": "sol",
+        "size": 5130
+      },
+      {
+        "type": "file",
+        "name": "ZRC20Base.sol",
+        "path": "contracts/ZRC20Base.sol",
+        "ext": "sol",
+        "size": 14168
+      },
+      {
+        "type": "file",
+        "name": "ZRC20Factory.sol",
+        "path": "contracts/ZRC20Factory.sol",
+        "ext": "sol",
+        "size": 6507
+      },
+      {
+        "type": "file",
+        "name": "ZRC20FlashMint.sol",
+        "path": "contracts/ZRC20FlashMint.sol",
+        "ext": "sol",
+        "size": 13122
+      },
+      {
+        "type": "file",
+        "name": "ZRC20Staking.sol",
+        "path": "contracts/ZRC20Staking.sol",
+        "ext": "sol",
+        "size": 8417
+      },
+      {
+        "type": "file",
+        "name": "ZRC20Standard.md",
+        "path": "contracts/ZRC20Standard.md",
+        "ext": "md",
+        "size": 11939
+      },
+      {
+        "type": "file",
+        "name": "ZRC20Token.sol",
+        "path": "contracts/ZRC20Token.sol",
+        "ext": "sol",
+        "size": 18511
+      },
+      {
+        "type": "file",
+        "name": "ZRC20TokenLocker.sol",
+        "path": "contracts/ZRC20TokenLocker.sol",
+        "ext": "sol",
+        "size": 3858
+      },
+      {
+        "type": "file",
+        "name": "ZRC20Vesting.sol",
+        "path": "contracts/ZRC20Vesting.sol",
+        "ext": "sol",
+        "size": 6035
+      },
+      {
+        "type": "file",
+        "name": "ZRC721Base.sol",
+        "path": "contracts/ZRC721Base.sol",
+        "ext": "sol",
+        "size": 13014
+      },
+      {
+        "type": "file",
+        "name": "ZUSD.sol",
+        "path": "contracts/ZUSD.sol",
+        "ext": "sol",
+        "size": 6798
+      },
+      {
+        "type": "file",
+        "name": "ZusdPricePeg.sol",
+        "path": "contracts/ZusdPricePeg.sol",
+        "ext": "sol",
+        "size": 9440
+      },
+      {
+        "type": "file",
+        "name": "ZusdStabilityPool.sol",
+        "path": "contracts/ZusdStabilityPool.sol",
+        "ext": "sol",
+        "size": 8538
+      },
+      {
+        "type": "file",
+        "name": "ZusdVault.sol",
+        "path": "contracts/ZusdVault.sol",
+        "ext": "sol",
+        "size": 38076
       }
     ]
   },
   {
     "type": "dir",
-    "name": "docker",
-    "path": "docker",
+    "name": "node",
+    "path": "node",
     "children": [
       {
-        "type": "file",
-        "name": "docker-compose.yml",
-        "path": "docker/docker-compose.yml",
-        "ext": "yml",
-        "size": 1192
+        "type": "dir",
+        "name": "tests",
+        "path": "node/tests",
+        "children": [
+          {
+            "type": "file",
+            "name": "pruner_producer_e2e.rs",
+            "path": "node/tests/pruner_producer_e2e.rs",
+            "ext": "rs",
+            "size": 7171
+          },
+          {
+            "type": "file",
+            "name": "snapshot_import_boundary.rs",
+            "path": "node/tests/snapshot_import_boundary.rs",
+            "ext": "rs",
+            "size": 4265
+          }
+        ]
+      },
+      {
+        "type": "dir",
+        "name": "configs",
+        "path": "node/configs",
+        "children": [
+          {
+            "type": "file",
+            "name": "devnet.toml",
+            "path": "node/configs/devnet.toml",
+            "ext": "toml",
+            "size": 1698
+          },
+          {
+            "type": "file",
+            "name": "mainnet.toml",
+            "path": "node/configs/mainnet.toml",
+            "ext": "toml",
+            "size": 1887
+          },
+          {
+            "type": "file",
+            "name": "testnet.toml",
+            "path": "node/configs/testnet.toml",
+            "ext": "toml",
+            "size": 2261
+          },
+          {
+            "type": "file",
+            "name": "trusted_setup_devnet.txt",
+            "path": "node/configs/trusted_setup_devnet.txt",
+            "ext": "txt",
+            "size": 410115
+          },
+          {
+            "type": "file",
+            "name": "trusted_setup.txt",
+            "path": "node/configs/trusted_setup.txt",
+            "ext": "txt",
+            "size": 807177
+          }
+        ]
+      },
+      {
+        "type": "dir",
+        "name": "src",
+        "path": "node/src",
+        "children": [
+          {
+            "type": "dir",
+            "name": "bin",
+            "path": "node/src/bin",
+            "children": [
+              {
+                "type": "file",
+                "name": "zbx-keygen.rs",
+                "path": "node/src/bin/zbx-keygen.rs",
+                "ext": "rs",
+                "size": 4870
+              },
+              {
+                "type": "file",
+                "name": "zbx-keygen.rs.bak",
+                "path": "node/src/bin/zbx-keygen.rs.bak",
+                "ext": "bak",
+                "size": 4870
+              }
+            ]
+          },
+          {
+            "type": "file",
+            "name": "block_producer.rs",
+            "path": "node/src/block_producer.rs",
+            "ext": "rs",
+            "size": 45308
+          },
+          {
+            "type": "file",
+            "name": "config.rs",
+            "path": "node/src/config.rs",
+            "ext": "rs",
+            "size": 21491
+          },
+          {
+            "type": "file",
+            "name": "config.rs.bak",
+            "path": "node/src/config.rs.bak",
+            "ext": "bak",
+            "size": 21148
+          },
+          {
+            "type": "file",
+            "name": "consensus.rs",
+            "path": "node/src/consensus.rs",
+            "ext": "rs",
+            "size": 57528
+          },
+          {
+            "type": "file",
+            "name": "genesis.rs",
+            "path": "node/src/genesis.rs",
+            "ext": "rs",
+            "size": 19685
+          },
+          {
+            "type": "file",
+            "name": "lib.rs",
+            "path": "node/src/lib.rs",
+            "ext": "rs",
+            "size": 1035
+          },
+          {
+            "type": "file",
+            "name": "main.rs",
+            "path": "node/src/main.rs",
+            "ext": "rs",
+            "size": 19426
+          },
+          {
+            "type": "file",
+            "name": "network.rs",
+            "path": "node/src/network.rs",
+            "ext": "rs",
+            "size": 56085
+          },
+          {
+            "type": "file",
+            "name": "node.rs",
+            "path": "node/src/node.rs",
+            "ext": "rs",
+            "size": 47166
+          },
+          {
+            "type": "file",
+            "name": "node.rs.bak",
+            "path": "node/src/node.rs.bak",
+            "ext": "bak",
+            "size": 45097
+          },
+          {
+            "type": "file",
+            "name": "noise.rs",
+            "path": "node/src/noise.rs",
+            "ext": "rs",
+            "size": 11606
+          },
+          {
+            "type": "file",
+            "name": "readiness.rs",
+            "path": "node/src/readiness.rs",
+            "ext": "rs",
+            "size": 19772
+          },
+          {
+            "type": "file",
+            "name": "snapshot_import.rs",
+            "path": "node/src/snapshot_import.rs",
+            "ext": "rs",
+            "size": 25120
+          }
+        ]
       },
       {
         "type": "file",
-        "name": "Dockerfile",
-        "path": "docker/Dockerfile",
-        "ext": "",
-        "size": 2310
+        "name": "Cargo.toml",
+        "path": "node/Cargo.toml",
+        "ext": "toml",
+        "size": 2751
       }
     ]
   },
@@ -8695,652 +8646,169 @@
   },
   {
     "type": "dir",
-    "name": "fuzz",
-    "path": "fuzz",
+    "name": "config",
+    "path": "config",
+    "children": [
+      {
+        "type": "file",
+        "name": "devnet.toml",
+        "path": "config/devnet.toml",
+        "ext": "toml",
+        "size": 1262
+      },
+      {
+        "type": "file",
+        "name": "mainnet-genesis.json",
+        "path": "config/mainnet-genesis.json",
+        "ext": "json",
+        "size": 8063
+      },
+      {
+        "type": "file",
+        "name": "mainnet-validators.json",
+        "path": "config/mainnet-validators.json",
+        "ext": "json",
+        "size": 2236
+      },
+      {
+        "type": "file",
+        "name": "mainnet.toml",
+        "path": "config/mainnet.toml",
+        "ext": "toml",
+        "size": 1148
+      },
+      {
+        "type": "file",
+        "name": "testnet-genesis-zusd-note.md",
+        "path": "config/testnet-genesis-zusd-note.md",
+        "ext": "md",
+        "size": 956
+      },
+      {
+        "type": "file",
+        "name": "testnet-genesis.json",
+        "path": "config/testnet-genesis.json",
+        "ext": "json",
+        "size": 510
+      },
+      {
+        "type": "file",
+        "name": "testnet.toml",
+        "path": "config/testnet.toml",
+        "ext": "toml",
+        "size": 2616
+      }
+    ]
+  },
+  {
+    "type": "dir",
+    "name": "deploy",
+    "path": "deploy",
     "children": [
       {
         "type": "dir",
-        "name": "fuzz_targets",
-        "path": "fuzz/fuzz_targets",
+        "name": "scripts",
+        "path": "deploy/scripts",
         "children": [
           {
             "type": "file",
-            "name": "block_import.rs",
-            "path": "fuzz/fuzz_targets/block_import.rs",
-            "ext": "rs",
+            "name": "deploy.sh",
+            "path": "deploy/scripts/deploy.sh",
+            "ext": "sh",
+            "size": 2672
+          }
+        ]
+      },
+      {
+        "type": "dir",
+        "name": "monitoring",
+        "path": "deploy/monitoring",
+        "children": [
+          {
+            "type": "file",
+            "name": "prometheus.yml",
+            "path": "deploy/monitoring/prometheus.yml",
+            "ext": "yml",
+            "size": 359
+          }
+        ]
+      },
+      {
+        "type": "dir",
+        "name": "nginx",
+        "path": "deploy/nginx",
+        "children": [
+          {
+            "type": "file",
+            "name": "zbx-rpc.conf",
+            "path": "deploy/nginx/zbx-rpc.conf",
+            "ext": "conf",
+            "size": 5164
+          }
+        ]
+      },
+      {
+        "type": "dir",
+        "name": "systemd",
+        "path": "deploy/systemd",
+        "children": [
+          {
+            "type": "file",
+            "name": "zbx-mainnet.service",
+            "path": "deploy/systemd/zbx-mainnet.service",
+            "ext": "service",
+            "size": 889
+          },
+          {
+            "type": "file",
+            "name": "zbx-testnet.service",
+            "path": "deploy/systemd/zbx-testnet.service",
+            "ext": "service",
             "size": 848
-          },
-          {
-            "type": "file",
-            "name": "fuzz_payid_parser.rs",
-            "path": "fuzz/fuzz_targets/fuzz_payid_parser.rs",
-            "ext": "rs",
-            "size": 2071
-          },
-          {
-            "type": "file",
-            "name": "fuzz_rlp_decode_arbitrary.rs",
-            "path": "fuzz/fuzz_targets/fuzz_rlp_decode_arbitrary.rs",
-            "ext": "rs",
-            "size": 1322
-          },
-          {
-            "type": "file",
-            "name": "fuzz_rlp_encode_decode.rs",
-            "path": "fuzz/fuzz_targets/fuzz_rlp_encode_decode.rs",
-            "ext": "rs",
-            "size": 2100
-          },
-          {
-            "type": "file",
-            "name": "fuzz_trie_node_decode.rs",
-            "path": "fuzz/fuzz_targets/fuzz_trie_node_decode.rs",
-            "ext": "rs",
-            "size": 2218
-          },
-          {
-            "type": "file",
-            "name": "fuzz_zvm_bytecode.rs",
-            "path": "fuzz/fuzz_targets/fuzz_zvm_bytecode.rs",
-            "ext": "rs",
-            "size": 1923
-          },
-          {
-            "type": "file",
-            "name": "fuzz_zvm_native_opcodes.rs",
-            "path": "fuzz/fuzz_targets/fuzz_zvm_native_opcodes.rs",
-            "ext": "rs",
-            "size": 2161
-          },
-          {
-            "type": "file",
-            "name": "fuzz_zvm_opcodes.rs",
-            "path": "fuzz/fuzz_targets/fuzz_zvm_opcodes.rs",
-            "ext": "rs",
-            "size": 2257
-          },
-          {
-            "type": "file",
-            "name": "rlp_decode.rs",
-            "path": "fuzz/fuzz_targets/rlp_decode.rs",
-            "ext": "rs",
-            "size": 710
-          },
-          {
-            "type": "file",
-            "name": "tx_decode.rs",
-            "path": "fuzz/fuzz_targets/tx_decode.rs",
-            "ext": "rs",
-            "size": 764
           }
         ]
       },
       {
         "type": "file",
-        "name": "Cargo.toml",
-        "path": "fuzz/Cargo.toml",
-        "ext": "toml",
-        "size": 915
-      }
-    ]
-  },
-  {
-    "type": "dir",
-    "name": "k8s",
-    "path": "k8s",
-    "children": [
-      {
-        "type": "file",
-        "name": "archive-node.yaml",
-        "path": "k8s/archive-node.yaml",
-        "ext": "yaml",
-        "size": 1820
+        "name": "DEPLOY_GUIDE.md",
+        "path": "deploy/DEPLOY_GUIDE.md",
+        "ext": "md",
+        "size": 6560
       },
       {
         "type": "file",
-        "name": "bridge-relayer.yaml",
-        "path": "k8s/bridge-relayer.yaml",
-        "ext": "yaml",
-        "size": 3340
-      },
-      {
-        "type": "file",
-        "name": "bundler.yaml",
-        "path": "k8s/bundler.yaml",
-        "ext": "yaml",
-        "size": 1726
-      },
-      {
-        "type": "file",
-        "name": "da-node.yaml",
-        "path": "k8s/da-node.yaml",
-        "ext": "yaml",
-        "size": 2688
-      },
-      {
-        "type": "file",
-        "name": "explorer.yaml",
-        "path": "k8s/explorer.yaml",
-        "ext": "yaml",
-        "size": 2128
-      },
-      {
-        "type": "file",
-        "name": "faucet.yaml",
-        "path": "k8s/faucet.yaml",
-        "ext": "yaml",
-        "size": 2426
-      },
-      {
-        "type": "file",
-        "name": "indexer.yaml",
-        "path": "k8s/indexer.yaml",
-        "ext": "yaml",
-        "size": 2234
-      },
-      {
-        "type": "file",
-        "name": "light-node.yaml",
-        "path": "k8s/light-node.yaml",
-        "ext": "yaml",
-        "size": 2075
-      },
-      {
-        "type": "file",
-        "name": "monitoring.yaml",
-        "path": "k8s/monitoring.yaml",
-        "ext": "yaml",
-        "size": 2367
-      },
-      {
-        "type": "file",
-        "name": "prover.yaml",
-        "path": "k8s/prover.yaml",
-        "ext": "yaml",
-        "size": 2475
-      },
-      {
-        "type": "file",
-        "name": "redis.yaml",
-        "path": "k8s/redis.yaml",
-        "ext": "yaml",
-        "size": 1422
-      },
-      {
-        "type": "file",
-        "name": "rpc-service.yaml",
-        "path": "k8s/rpc-service.yaml",
-        "ext": "yaml",
-        "size": 3340
-      },
-      {
-        "type": "file",
-        "name": "validator-deployment.yaml",
-        "path": "k8s/validator-deployment.yaml",
-        "ext": "yaml",
-        "size": 2787
-      }
-    ]
-  },
-  {
-    "type": "dir",
-    "name": "monitoring",
-    "path": "monitoring",
-    "children": [
-      {
-        "type": "dir",
-        "name": "alerts",
-        "path": "monitoring/alerts",
-        "children": [
-          {
-            "type": "file",
-            "name": "chain.yml",
-            "path": "monitoring/alerts/chain.yml",
-            "ext": "yml",
-            "size": 2064
-          },
-          {
-            "type": "file",
-            "name": "validator.yml",
-            "path": "monitoring/alerts/validator.yml",
-            "ext": "yml",
-            "size": 5902
-          }
-        ]
-      },
-      {
-        "type": "dir",
-        "name": "grafana",
-        "path": "monitoring/grafana",
-        "children": [
-          {
-            "type": "file",
-            "name": "zbx_dashboard.json",
-            "path": "monitoring/grafana/zbx_dashboard.json",
-            "ext": "json",
-            "size": 3198
-          }
-        ]
-      },
-      {
-        "type": "file",
-        "name": "alertmanager.yml",
-        "path": "monitoring/alertmanager.yml",
+        "name": "docker-compose.production.yml",
+        "path": "deploy/docker-compose.production.yml",
         "ext": "yml",
-        "size": 760
+        "size": 3756
       },
       {
         "type": "file",
-        "name": "grafana-dashboard.json",
-        "path": "monitoring/grafana-dashboard.json",
+        "name": "genesis-fill.sh",
+        "path": "deploy/genesis-fill.sh",
+        "ext": "sh",
+        "size": 8562
+      },
+      {
+        "type": "file",
+        "name": "mainnet-genesis.template.json",
+        "path": "deploy/mainnet-genesis.template.json",
         "ext": "json",
-        "size": 1999
+        "size": 9301
       },
       {
         "type": "file",
-        "name": "prometheus.yml",
-        "path": "monitoring/prometheus.yml",
-        "ext": "yml",
-        "size": 1743
-      }
-    ]
-  },
-  {
-    "type": "dir",
-    "name": "node",
-    "path": "node",
-    "children": [
-      {
-        "type": "dir",
-        "name": "configs",
-        "path": "node/configs",
-        "children": [
-          {
-            "type": "file",
-            "name": "devnet.toml",
-            "path": "node/configs/devnet.toml",
-            "ext": "toml",
-            "size": 1698
-          },
-          {
-            "type": "file",
-            "name": "mainnet.toml",
-            "path": "node/configs/mainnet.toml",
-            "ext": "toml",
-            "size": 1887
-          },
-          {
-            "type": "file",
-            "name": "testnet.toml",
-            "path": "node/configs/testnet.toml",
-            "ext": "toml",
-            "size": 2261
-          },
-          {
-            "type": "file",
-            "name": "trusted_setup_devnet.txt",
-            "path": "node/configs/trusted_setup_devnet.txt",
-            "ext": "txt",
-            "size": 410115
-          },
-          {
-            "type": "file",
-            "name": "trusted_setup.txt",
-            "path": "node/configs/trusted_setup.txt",
-            "ext": "txt",
-            "size": 807177
-          }
-        ]
-      },
-      {
-        "type": "dir",
-        "name": "src",
-        "path": "node/src",
-        "children": [
-          {
-            "type": "dir",
-            "name": "bin",
-            "path": "node/src/bin",
-            "children": [
-              {
-                "type": "file",
-                "name": "zbx-keygen.rs",
-                "path": "node/src/bin/zbx-keygen.rs",
-                "ext": "rs",
-                "size": 4870
-              },
-              {
-                "type": "file",
-                "name": "zbx-keygen.rs.bak",
-                "path": "node/src/bin/zbx-keygen.rs.bak",
-                "ext": "bak",
-                "size": 4870
-              }
-            ]
-          },
-          {
-            "type": "file",
-            "name": "block_producer.rs",
-            "path": "node/src/block_producer.rs",
-            "ext": "rs",
-            "size": 45308
-          },
-          {
-            "type": "file",
-            "name": "config.rs",
-            "path": "node/src/config.rs",
-            "ext": "rs",
-            "size": 21491
-          },
-          {
-            "type": "file",
-            "name": "config.rs.bak",
-            "path": "node/src/config.rs.bak",
-            "ext": "bak",
-            "size": 21148
-          },
-          {
-            "type": "file",
-            "name": "consensus.rs",
-            "path": "node/src/consensus.rs",
-            "ext": "rs",
-            "size": 57528
-          },
-          {
-            "type": "file",
-            "name": "genesis.rs",
-            "path": "node/src/genesis.rs",
-            "ext": "rs",
-            "size": 19685
-          },
-          {
-            "type": "file",
-            "name": "lib.rs",
-            "path": "node/src/lib.rs",
-            "ext": "rs",
-            "size": 1035
-          },
-          {
-            "type": "file",
-            "name": "main.rs",
-            "path": "node/src/main.rs",
-            "ext": "rs",
-            "size": 19426
-          },
-          {
-            "type": "file",
-            "name": "network.rs",
-            "path": "node/src/network.rs",
-            "ext": "rs",
-            "size": 56085
-          },
-          {
-            "type": "file",
-            "name": "node.rs",
-            "path": "node/src/node.rs",
-            "ext": "rs",
-            "size": 47166
-          },
-          {
-            "type": "file",
-            "name": "node.rs.bak",
-            "path": "node/src/node.rs.bak",
-            "ext": "bak",
-            "size": 45097
-          },
-          {
-            "type": "file",
-            "name": "noise.rs",
-            "path": "node/src/noise.rs",
-            "ext": "rs",
-            "size": 11606
-          },
-          {
-            "type": "file",
-            "name": "readiness.rs",
-            "path": "node/src/readiness.rs",
-            "ext": "rs",
-            "size": 19772
-          },
-          {
-            "type": "file",
-            "name": "snapshot_import.rs",
-            "path": "node/src/snapshot_import.rs",
-            "ext": "rs",
-            "size": 25120
-          }
-        ]
-      },
-      {
-        "type": "dir",
-        "name": "tests",
-        "path": "node/tests",
-        "children": [
-          {
-            "type": "file",
-            "name": "pruner_producer_e2e.rs",
-            "path": "node/tests/pruner_producer_e2e.rs",
-            "ext": "rs",
-            "size": 7171
-          },
-          {
-            "type": "file",
-            "name": "snapshot_import_boundary.rs",
-            "path": "node/tests/snapshot_import_boundary.rs",
-            "ext": "rs",
-            "size": 4265
-          }
-        ]
-      },
-      {
-        "type": "file",
-        "name": "Cargo.toml",
-        "path": "node/Cargo.toml",
+        "name": "mainnet.production.toml",
+        "path": "deploy/mainnet.production.toml",
         "ext": "toml",
-        "size": 2751
-      }
-    ]
-  },
-  {
-    "type": "dir",
-    "name": "proto",
-    "path": "proto",
-    "children": [
-      {
-        "type": "file",
-        "name": "consensus.proto",
-        "path": "proto/consensus.proto",
-        "ext": "proto",
-        "size": 1648
+        "size": 1373
       },
       {
         "type": "file",
-        "name": "da.proto",
-        "path": "proto/da.proto",
-        "ext": "proto",
-        "size": 1529
-      },
-      {
-        "type": "file",
-        "name": "node.proto",
-        "path": "proto/node.proto",
-        "ext": "proto",
-        "size": 2094
-      },
-      {
-        "type": "file",
-        "name": "prover.proto",
-        "path": "proto/prover.proto",
-        "ext": "proto",
-        "size": 1934
-      }
-    ]
-  },
-  {
-    "type": "dir",
-    "name": "scripts",
-    "path": "scripts",
-    "children": [
-      {
-        "type": "file",
-        "name": "benchmark.sh",
-        "path": "scripts/benchmark.sh",
+        "name": "vps-setup.sh",
+        "path": "deploy/vps-setup.sh",
         "ext": "sh",
-        "size": 1514
-      },
-      {
-        "type": "file",
-        "name": "cargo-env.sh",
-        "path": "scripts/cargo-env.sh",
-        "ext": "sh",
-        "size": 1056
-      },
-      {
-        "type": "file",
-        "name": "check-chain-id.sh",
-        "path": "scripts/check-chain-id.sh",
-        "ext": "sh",
-        "size": 6202
-      },
-      {
-        "type": "file",
-        "name": "check-orphans.sh",
-        "path": "scripts/check-orphans.sh",
-        "ext": "sh",
-        "size": 2823
-      },
-      {
-        "type": "file",
-        "name": "ci-check.sh",
-        "path": "scripts/ci-check.sh",
-        "ext": "sh",
-        "size": 4325
-      },
-      {
-        "type": "file",
-        "name": "da-submit.sh",
-        "path": "scripts/da-submit.sh",
-        "ext": "sh",
-        "size": 1528
-      },
-      {
-        "type": "file",
-        "name": "deploy-contracts.sh",
-        "path": "scripts/deploy-contracts.sh",
-        "ext": "sh",
-        "size": 5360
-      },
-      {
-        "type": "file",
-        "name": "export-state.sh",
-        "path": "scripts/export-state.sh",
-        "ext": "sh",
-        "size": 1590
-      },
-      {
-        "type": "file",
-        "name": "fuzz-ci.sh",
-        "path": "scripts/fuzz-ci.sh",
-        "ext": "sh",
-        "size": 2123
-      },
-      {
-        "type": "file",
-        "name": "generate-genesis.sh",
-        "path": "scripts/generate-genesis.sh",
-        "ext": "sh",
-        "size": 2027
-      },
-      {
-        "type": "file",
-        "name": "keygen.sh",
-        "path": "scripts/keygen.sh",
-        "ext": "sh",
-        "size": 3950
-      },
-      {
-        "type": "file",
-        "name": "load-test.sh",
-        "path": "scripts/load-test.sh",
-        "ext": "sh",
-        "size": 1815
-      },
-      {
-        "type": "file",
-        "name": "mainnet-add-validator.sh",
-        "path": "scripts/mainnet-add-validator.sh",
-        "ext": "sh",
-        "size": 15210
-      },
-      {
-        "type": "file",
-        "name": "mainnet-deploy.sh",
-        "path": "scripts/mainnet-deploy.sh",
-        "ext": "sh",
-        "size": 17476
-      },
-      {
-        "type": "file",
-        "name": "mainnet-launch.sh",
-        "path": "scripts/mainnet-launch.sh",
-        "ext": "sh",
-        "size": 4165
-      },
-      {
-        "type": "file",
-        "name": "run-fuzz.sh",
-        "path": "scripts/run-fuzz.sh",
-        "ext": "sh",
-        "size": 1758
-      },
-      {
-        "type": "file",
-        "name": "slither.config.json",
-        "path": "scripts/slither.config.json",
-        "ext": "json",
-        "size": 333
-      },
-      {
-        "type": "file",
-        "name": "snapshot.sh",
-        "path": "scripts/snapshot.sh",
-        "ext": "sh",
-        "size": 2921
-      },
-      {
-        "type": "file",
-        "name": "testnet-add-validator.sh",
-        "path": "scripts/testnet-add-validator.sh",
-        "ext": "sh",
-        "size": 23467
-      },
-      {
-        "type": "file",
-        "name": "testnet-deploy.sh",
-        "path": "scripts/testnet-deploy.sh",
-        "ext": "sh",
-        "size": 12092
-      },
-      {
-        "type": "file",
-        "name": "testnet-genesis-keygen.sh",
-        "path": "scripts/testnet-genesis-keygen.sh",
-        "ext": "sh",
-        "size": 4758
-      },
-      {
-        "type": "file",
-        "name": "upgrade-contracts.sh",
-        "path": "scripts/upgrade-contracts.sh",
-        "ext": "sh",
-        "size": 3505
-      },
-      {
-        "type": "file",
-        "name": "verify-contracts.sh",
-        "path": "scripts/verify-contracts.sh",
-        "ext": "sh",
-        "size": 2125
+        "size": 24039
       }
     ]
   },
@@ -9696,6 +9164,174 @@
   },
   {
     "type": "dir",
+    "name": "scripts",
+    "path": "scripts",
+    "children": [
+      {
+        "type": "file",
+        "name": "benchmark.sh",
+        "path": "scripts/benchmark.sh",
+        "ext": "sh",
+        "size": 1514
+      },
+      {
+        "type": "file",
+        "name": "cargo-env.sh",
+        "path": "scripts/cargo-env.sh",
+        "ext": "sh",
+        "size": 1056
+      },
+      {
+        "type": "file",
+        "name": "check-chain-id.sh",
+        "path": "scripts/check-chain-id.sh",
+        "ext": "sh",
+        "size": 6202
+      },
+      {
+        "type": "file",
+        "name": "check-orphans.sh",
+        "path": "scripts/check-orphans.sh",
+        "ext": "sh",
+        "size": 2823
+      },
+      {
+        "type": "file",
+        "name": "ci-check.sh",
+        "path": "scripts/ci-check.sh",
+        "ext": "sh",
+        "size": 4325
+      },
+      {
+        "type": "file",
+        "name": "da-submit.sh",
+        "path": "scripts/da-submit.sh",
+        "ext": "sh",
+        "size": 1528
+      },
+      {
+        "type": "file",
+        "name": "deploy-contracts.sh",
+        "path": "scripts/deploy-contracts.sh",
+        "ext": "sh",
+        "size": 5360
+      },
+      {
+        "type": "file",
+        "name": "export-state.sh",
+        "path": "scripts/export-state.sh",
+        "ext": "sh",
+        "size": 1590
+      },
+      {
+        "type": "file",
+        "name": "fuzz-ci.sh",
+        "path": "scripts/fuzz-ci.sh",
+        "ext": "sh",
+        "size": 2123
+      },
+      {
+        "type": "file",
+        "name": "generate-genesis.sh",
+        "path": "scripts/generate-genesis.sh",
+        "ext": "sh",
+        "size": 2027
+      },
+      {
+        "type": "file",
+        "name": "keygen.sh",
+        "path": "scripts/keygen.sh",
+        "ext": "sh",
+        "size": 3950
+      },
+      {
+        "type": "file",
+        "name": "load-test.sh",
+        "path": "scripts/load-test.sh",
+        "ext": "sh",
+        "size": 1815
+      },
+      {
+        "type": "file",
+        "name": "mainnet-add-validator.sh",
+        "path": "scripts/mainnet-add-validator.sh",
+        "ext": "sh",
+        "size": 15210
+      },
+      {
+        "type": "file",
+        "name": "mainnet-deploy.sh",
+        "path": "scripts/mainnet-deploy.sh",
+        "ext": "sh",
+        "size": 17476
+      },
+      {
+        "type": "file",
+        "name": "mainnet-launch.sh",
+        "path": "scripts/mainnet-launch.sh",
+        "ext": "sh",
+        "size": 4165
+      },
+      {
+        "type": "file",
+        "name": "run-fuzz.sh",
+        "path": "scripts/run-fuzz.sh",
+        "ext": "sh",
+        "size": 1758
+      },
+      {
+        "type": "file",
+        "name": "slither.config.json",
+        "path": "scripts/slither.config.json",
+        "ext": "json",
+        "size": 333
+      },
+      {
+        "type": "file",
+        "name": "snapshot.sh",
+        "path": "scripts/snapshot.sh",
+        "ext": "sh",
+        "size": 2921
+      },
+      {
+        "type": "file",
+        "name": "testnet-add-validator.sh",
+        "path": "scripts/testnet-add-validator.sh",
+        "ext": "sh",
+        "size": 23467
+      },
+      {
+        "type": "file",
+        "name": "testnet-deploy.sh",
+        "path": "scripts/testnet-deploy.sh",
+        "ext": "sh",
+        "size": 12092
+      },
+      {
+        "type": "file",
+        "name": "testnet-genesis-keygen.sh",
+        "path": "scripts/testnet-genesis-keygen.sh",
+        "ext": "sh",
+        "size": 4758
+      },
+      {
+        "type": "file",
+        "name": "upgrade-contracts.sh",
+        "path": "scripts/upgrade-contracts.sh",
+        "ext": "sh",
+        "size": 3505
+      },
+      {
+        "type": "file",
+        "name": "verify-contracts.sh",
+        "path": "scripts/verify-contracts.sh",
+        "ext": "sh",
+        "size": 2125
+      }
+    ]
+  },
+  {
+    "type": "dir",
     "name": "tests",
     "path": "tests",
     "children": [
@@ -9976,6 +9612,370 @@
             "path": "tests/unit/types.rs",
             "ext": "rs",
             "size": 1762
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "dir",
+    "name": "benches",
+    "path": "benches",
+    "children": [
+      {
+        "type": "file",
+        "name": "block_execution.rs",
+        "path": "benches/block_execution.rs",
+        "ext": "rs",
+        "size": 3344
+      },
+      {
+        "type": "file",
+        "name": "crypto.rs",
+        "path": "benches/crypto.rs",
+        "ext": "rs",
+        "size": 942
+      },
+      {
+        "type": "file",
+        "name": "evm_opcodes.rs",
+        "path": "benches/evm_opcodes.rs",
+        "ext": "rs",
+        "size": 1332
+      },
+      {
+        "type": "file",
+        "name": "tx_throughput.rs",
+        "path": "benches/tx_throughput.rs",
+        "ext": "rs",
+        "size": 1684
+      }
+    ]
+  },
+  {
+    "type": "dir",
+    "name": "docker",
+    "path": "docker",
+    "children": [
+      {
+        "type": "file",
+        "name": "docker-compose.yml",
+        "path": "docker/docker-compose.yml",
+        "ext": "yml",
+        "size": 1192
+      },
+      {
+        "type": "file",
+        "name": "Dockerfile",
+        "path": "docker/Dockerfile",
+        "ext": "",
+        "size": 2310
+      }
+    ]
+  },
+  {
+    "type": "dir",
+    "name": "k8s",
+    "path": "k8s",
+    "children": [
+      {
+        "type": "file",
+        "name": "archive-node.yaml",
+        "path": "k8s/archive-node.yaml",
+        "ext": "yaml",
+        "size": 1820
+      },
+      {
+        "type": "file",
+        "name": "bridge-relayer.yaml",
+        "path": "k8s/bridge-relayer.yaml",
+        "ext": "yaml",
+        "size": 3340
+      },
+      {
+        "type": "file",
+        "name": "bundler.yaml",
+        "path": "k8s/bundler.yaml",
+        "ext": "yaml",
+        "size": 1726
+      },
+      {
+        "type": "file",
+        "name": "da-node.yaml",
+        "path": "k8s/da-node.yaml",
+        "ext": "yaml",
+        "size": 2688
+      },
+      {
+        "type": "file",
+        "name": "explorer.yaml",
+        "path": "k8s/explorer.yaml",
+        "ext": "yaml",
+        "size": 2128
+      },
+      {
+        "type": "file",
+        "name": "faucet.yaml",
+        "path": "k8s/faucet.yaml",
+        "ext": "yaml",
+        "size": 2426
+      },
+      {
+        "type": "file",
+        "name": "indexer.yaml",
+        "path": "k8s/indexer.yaml",
+        "ext": "yaml",
+        "size": 2234
+      },
+      {
+        "type": "file",
+        "name": "light-node.yaml",
+        "path": "k8s/light-node.yaml",
+        "ext": "yaml",
+        "size": 2075
+      },
+      {
+        "type": "file",
+        "name": "monitoring.yaml",
+        "path": "k8s/monitoring.yaml",
+        "ext": "yaml",
+        "size": 2367
+      },
+      {
+        "type": "file",
+        "name": "prover.yaml",
+        "path": "k8s/prover.yaml",
+        "ext": "yaml",
+        "size": 2475
+      },
+      {
+        "type": "file",
+        "name": "redis.yaml",
+        "path": "k8s/redis.yaml",
+        "ext": "yaml",
+        "size": 1422
+      },
+      {
+        "type": "file",
+        "name": "rpc-service.yaml",
+        "path": "k8s/rpc-service.yaml",
+        "ext": "yaml",
+        "size": 3340
+      },
+      {
+        "type": "file",
+        "name": "validator-deployment.yaml",
+        "path": "k8s/validator-deployment.yaml",
+        "ext": "yaml",
+        "size": 2787
+      }
+    ]
+  },
+  {
+    "type": "dir",
+    "name": "monitoring",
+    "path": "monitoring",
+    "children": [
+      {
+        "type": "dir",
+        "name": "alerts",
+        "path": "monitoring/alerts",
+        "children": [
+          {
+            "type": "file",
+            "name": "chain.yml",
+            "path": "monitoring/alerts/chain.yml",
+            "ext": "yml",
+            "size": 2064
+          },
+          {
+            "type": "file",
+            "name": "validator.yml",
+            "path": "monitoring/alerts/validator.yml",
+            "ext": "yml",
+            "size": 5902
+          }
+        ]
+      },
+      {
+        "type": "dir",
+        "name": "grafana",
+        "path": "monitoring/grafana",
+        "children": [
+          {
+            "type": "file",
+            "name": "zbx_dashboard.json",
+            "path": "monitoring/grafana/zbx_dashboard.json",
+            "ext": "json",
+            "size": 3198
+          }
+        ]
+      },
+      {
+        "type": "file",
+        "name": "alertmanager.yml",
+        "path": "monitoring/alertmanager.yml",
+        "ext": "yml",
+        "size": 760
+      },
+      {
+        "type": "file",
+        "name": "grafana-dashboard.json",
+        "path": "monitoring/grafana-dashboard.json",
+        "ext": "json",
+        "size": 1999
+      },
+      {
+        "type": "file",
+        "name": "prometheus.yml",
+        "path": "monitoring/prometheus.yml",
+        "ext": "yml",
+        "size": 1743
+      }
+    ]
+  },
+  {
+    "type": "dir",
+    "name": "proto",
+    "path": "proto",
+    "children": [
+      {
+        "type": "file",
+        "name": "consensus.proto",
+        "path": "proto/consensus.proto",
+        "ext": "proto",
+        "size": 1648
+      },
+      {
+        "type": "file",
+        "name": "da.proto",
+        "path": "proto/da.proto",
+        "ext": "proto",
+        "size": 1529
+      },
+      {
+        "type": "file",
+        "name": "node.proto",
+        "path": "proto/node.proto",
+        "ext": "proto",
+        "size": 2094
+      },
+      {
+        "type": "file",
+        "name": "prover.proto",
+        "path": "proto/prover.proto",
+        "ext": "proto",
+        "size": 1934
+      }
+    ]
+  },
+  {
+    "type": "dir",
+    "name": "fuzz",
+    "path": "fuzz",
+    "children": [
+      {
+        "type": "dir",
+        "name": "fuzz_targets",
+        "path": "fuzz/fuzz_targets",
+        "children": [
+          {
+            "type": "file",
+            "name": "block_import.rs",
+            "path": "fuzz/fuzz_targets/block_import.rs",
+            "ext": "rs",
+            "size": 848
+          },
+          {
+            "type": "file",
+            "name": "fuzz_payid_parser.rs",
+            "path": "fuzz/fuzz_targets/fuzz_payid_parser.rs",
+            "ext": "rs",
+            "size": 2071
+          },
+          {
+            "type": "file",
+            "name": "fuzz_rlp_decode_arbitrary.rs",
+            "path": "fuzz/fuzz_targets/fuzz_rlp_decode_arbitrary.rs",
+            "ext": "rs",
+            "size": 1322
+          },
+          {
+            "type": "file",
+            "name": "fuzz_rlp_encode_decode.rs",
+            "path": "fuzz/fuzz_targets/fuzz_rlp_encode_decode.rs",
+            "ext": "rs",
+            "size": 2100
+          },
+          {
+            "type": "file",
+            "name": "fuzz_trie_node_decode.rs",
+            "path": "fuzz/fuzz_targets/fuzz_trie_node_decode.rs",
+            "ext": "rs",
+            "size": 2218
+          },
+          {
+            "type": "file",
+            "name": "fuzz_zvm_bytecode.rs",
+            "path": "fuzz/fuzz_targets/fuzz_zvm_bytecode.rs",
+            "ext": "rs",
+            "size": 1923
+          },
+          {
+            "type": "file",
+            "name": "fuzz_zvm_native_opcodes.rs",
+            "path": "fuzz/fuzz_targets/fuzz_zvm_native_opcodes.rs",
+            "ext": "rs",
+            "size": 2161
+          },
+          {
+            "type": "file",
+            "name": "fuzz_zvm_opcodes.rs",
+            "path": "fuzz/fuzz_targets/fuzz_zvm_opcodes.rs",
+            "ext": "rs",
+            "size": 2257
+          },
+          {
+            "type": "file",
+            "name": "rlp_decode.rs",
+            "path": "fuzz/fuzz_targets/rlp_decode.rs",
+            "ext": "rs",
+            "size": 710
+          },
+          {
+            "type": "file",
+            "name": "tx_decode.rs",
+            "path": "fuzz/fuzz_targets/tx_decode.rs",
+            "ext": "rs",
+            "size": 764
+          }
+        ]
+      },
+      {
+        "type": "file",
+        "name": "Cargo.toml",
+        "path": "fuzz/Cargo.toml",
+        "ext": "toml",
+        "size": 915
+      }
+    ]
+  },
+  {
+    "type": "dir",
+    "name": ".github",
+    "path": ".github",
+    "children": [
+      {
+        "type": "dir",
+        "name": "workflows",
+        "path": ".github/workflows",
+        "children": [
+          {
+            "type": "file",
+            "name": "mainnet-readiness.yml",
+            "path": ".github/workflows/mainnet-readiness.yml",
+            "ext": "yml",
+            "size": 3510
           }
         ]
       }
