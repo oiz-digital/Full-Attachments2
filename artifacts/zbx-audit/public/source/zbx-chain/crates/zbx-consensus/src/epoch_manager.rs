@@ -215,7 +215,23 @@ impl EpochManager {
         } else {
             let mut c = self.pending_candidates.drain(..).collect::<Vec<_>>();
             c.retain(|v| v.stake_wei >= MIN_VALIDATOR_STAKE);
-            c
+            // N-04 fix (Session 18): BFT requires n ≥ 3f+1 to tolerate f Byzantine
+            // faults.  For f=1 (minimum safety) we need at least 4 validators.
+            // If the filtered candidate set would leave fewer than 4 validators,
+            // carry the current set forward to prevent a chain halt caused by
+            // insufficient stake or a malicious staking-module manipulation.
+            const MIN_BFT_VALIDATORS: usize = 4;
+            if c.len() < MIN_BFT_VALIDATORS {
+                warn!(
+                    epoch = new_epoch,
+                    candidate_count = c.len(),
+                    min_required = MIN_BFT_VALIDATORS,
+                    "N-04: candidate set below BFT minimum — carrying over current validator set"
+                );
+                self.current.validators.clone()
+            } else {
+                c
+            }
         };
 
         let new_state = EpochState::new(new_epoch, self.epoch_length, candidates, state_root);

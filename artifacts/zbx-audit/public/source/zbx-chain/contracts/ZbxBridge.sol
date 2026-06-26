@@ -339,6 +339,10 @@ contract ZbxBridge is Governable, ReentrancyGuard {
 
     function removeRelayer(address relayer) external onlyAdmin {
         require(isRelayer[relayer], "Bridge: not a relayer");
+        // SOL-MS1 fix (Session 18): prevent removal that would leave the relayer
+        // pool below the threshold — that would permanently deadlock bridgeIn since
+        // threshold-many unique signers can never be gathered.
+        require(relayerList.length > threshold, "Bridge: cannot remove — relayer count would fall below threshold");
         isRelayer[relayer] = false;
         // Compact the list (preserve order is not required).
         for (uint256 i = 0; i < relayerList.length; i++) {

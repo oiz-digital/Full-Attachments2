@@ -19,7 +19,7 @@ export default function StatsBar() {
       <span className="text-muted-foreground">Blockers: <span className="text-red-400 font-bold">{metrics.productionBlockers}</span></span>
       <div className="ml-auto flex items-center gap-1.5">
         <div className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-        <span className="text-emerald-400">Audit Complete · May 03, 2026</span>
+        <span className="text-emerald-400">Audit Complete · Jun 25, 2026</span>
       </div>
     </div>
   );

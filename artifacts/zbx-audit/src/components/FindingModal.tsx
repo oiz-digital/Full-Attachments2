@@ -75,7 +75,7 @@ export default function FindingModal({ finding, onClose }: Props) {
                 <Calendar className="w-3 h-3" /> Discovered
               </div>
               <div className="text-xs text-foreground">Session {finding.session}</div>
-              <div className="text-[10px] text-muted-foreground mt-0.5">Rolling audit (Apr 30 – May 03, 2026)</div>
+              <div className="text-[10px] text-muted-foreground mt-0.5">Rolling audit (Apr 30 – Jun 25, 2026)</div>
             </div>
             <div className="bg-muted/30 rounded-lg p-3">
               <div className="flex items-center gap-1.5 text-[10px] font-mono text-muted-foreground uppercase tracking-wider mb-1.5">

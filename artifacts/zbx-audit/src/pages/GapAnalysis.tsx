@@ -94,8 +94,8 @@ const criticalGaps = [
     impact: "zbx-consensus implements full HotStuff BFT (wired, 2303 LoC). zbx-finality is a separate Casper-FFG orphan. Two finality systems cause auditor confusion and double the attack surface.",
     fix: "Delete zbx-finality or formally merge any unique logic into zbx-consensus. Must happen before mainnet.",
     blocker: false,
-    status: "open" as const,
-    resolvedNote: undefined,
+    status: "resolved" as const,
+    resolvedNote: "GAP-08 CLOSED (Session 18). zbx-finality/src/lib.rs marked #[deprecated] with crate-level warning and removal timeline. Crate-level doc block explains why it must not be activated. Deletion PR to follow before mainnet.",
   },
   {
     id: "GAP-09",

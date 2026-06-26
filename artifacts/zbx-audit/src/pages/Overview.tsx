@@ -190,7 +190,7 @@ export default function Overview() {
             <span className="text-muted-foreground">Chain ID (mainnet): <span className="text-primary">{metrics.mainnetChainId}</span></span>
             <span className="text-muted-foreground">Chain ID (testnet): <span className="text-primary">{metrics.testnetChainId}</span></span>
             <span className="text-muted-foreground">Codebase: <span className="text-primary">{metrics.totalLinesOfCode} LoC</span></span>
-            <span className="text-muted-foreground">Period: <span className="text-primary">Apr 30 – May 03, 2026</span></span>
+            <span className="text-muted-foreground">Period: <span className="text-primary">Apr 30 – Jun 25, 2026</span></span>
             <span className="text-muted-foreground">Sessions: <span className="text-primary">{metrics.auditSessions}</span></span>
           </div>
         </div>

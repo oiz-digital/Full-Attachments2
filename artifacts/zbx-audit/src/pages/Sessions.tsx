@@ -7,7 +7,7 @@ export default function Sessions() {
       <div>
         <h1 className="text-2xl font-bold text-foreground">Audit Sessions</h1>
         <p className="text-sm text-muted-foreground mt-1">
-          Rolling 14-session audit spanning ~72 hours of intensive analysis and remediation
+          Rolling {sessions.length}-session audit spanning ~72 hours of intensive analysis and remediation
         </p>
       </div>
 

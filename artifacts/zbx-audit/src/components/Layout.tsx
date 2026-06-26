@@ -6,6 +6,7 @@ import {
 } from "lucide-react";
 import GlobalSearch from "./GlobalSearch";
 import StatsBar from "./StatsBar";
+import { metrics } from "@/data/auditData";
 
 const nav = [
   { href: "/", label: "Overview", icon: LayoutDashboard },
@@ -72,8 +73,8 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         <div className="px-4 py-3 border-t border-sidebar-border">
           <div className="text-[9px] text-muted-foreground font-mono space-y-0.5">
             <div className="text-primary/70 font-semibold text-[10px]">Zebvix Technologies</div>
-            <div>Audit: Apr 30 – May 03, 2026</div>
-            <div>15 Sessions · 66 Crates · 73 Contracts</div>
+            <div>Audit: Apr 30 – Jun 25, 2026</div>
+            <div>{metrics.auditSessions} Sessions · {metrics.totalCrates} Crates · {metrics.totalContracts} Contracts</div>
           </div>
         </div>
       </aside>
